@@ -882,3 +882,234 @@ body {
     right: 2%;
   }
 }
+
+
+/* =====================================================
+   WEAPON & CHOOSE YOUR WEBİRP ON + 4'LÜ SOS SEÇİM BÖLÜMÜ
+   ===================================================== */
+.choose-weapon-section {
+  background-color: #080706;
+  padding: 5.5rem 0 6.5rem;
+}
+
+.weapon-icon-wrap {
+  margin-bottom: 4.5rem;
+}
+
+.weapon-emblem-svg {
+  filter: drop-shadow(0 6px 14px rgba(217, 78, 31, 0.35));
+}
+
+.weapon-typography-block {
+  position: relative;
+  line-height: 0.88;
+  user-select: none;
+  margin-bottom: 4rem;
+}
+
+/* CHOOSE YOUR - beyaz, içi dolu, orta boy, kabartmalı */
+.choose-your-text {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(1.6rem, 3.6vw, 3.1rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.14em;
+  text-shadow:
+    0 2px 0 #b8b8b8,
+    0 4px 0 #7a7a7a,
+    0 8px 18px rgba(0, 0, 0, 0.85);
+  position: relative;
+  z-index: 3;
+  margin-bottom: -0.35em; /* WEBİRP'in İ harfinin Y ile O arasına binmesi için */
+}
+
+/* WEBİRP & ON - ekranı kaplayacak kadar büyük, içi boş dış hatlı, kabartmalı */
+.webirp-text,
+.on-text {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 2.5px #f5e6cf;
+  letter-spacing: 0.04em;
+  text-shadow:
+    3px 3px 0 rgba(217, 78, 31, 0.35),
+    6px 6px 14px rgba(0, 0, 0, 0.9);
+  position: relative;
+  z-index: 2;
+}
+
+.webirp-text {
+  font-size: clamp(4.6rem, 19vw, 17rem);
+  line-height: 0.9;
+}
+
+.on-text {
+  font-size: clamp(5rem, 22vw, 19rem);
+  line-height: 0.86;
+}
+
+/* 4'lü Yatay Sos Kartları */
+.weapon-cards-row {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.weapon-product-card {
+  position: relative;
+  background: linear-gradient(180deg, #14110f 0%, #0b0908 100%);
+  border: 1px solid rgba(245, 230, 207, 0.22);
+  border-radius: 16px;
+  padding: 2rem 1.35rem 1.75rem;
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  transform: rotate(var(--card-tilt, 0deg));
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.65);
+}
+
+.weapon-product-card.is-aligned {
+  transform: rotate(0deg);
+}
+
+.weapon-product-card:hover {
+  border-color: rgba(245, 230, 207, 0.75);
+  box-shadow: 0 26px 50px rgba(0, 0, 0, 0.9);
+}
+
+/* Arka Plan Marka Logosu */
+.weapon-card-bg-logo {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.85);
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: 2.3rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: rgba(245, 230, 207, 0.12);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.45s ease;
+  z-index: 1;
+}
+
+.weapon-product-card:hover .weapon-card-bg-logo {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+/* İkincil Aroma Görselleri (Hover'da netleşip çoğalır) */
+.weapon-card-secondary {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.weapon-card-secondary .sec-item {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0;
+  filter: blur(6px);
+  transform: scale(0.5);
+  transition:
+    opacity 0.4s ease,
+    filter 0.4s ease,
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.weapon-card-secondary .sec-1 { top: 16%; left: 12%; }
+.weapon-card-secondary .sec-2 { top: 24%; right: 12%; transition-delay: 0.05s; }
+.weapon-card-secondary .sec-3 { bottom: 30%; left: 16%; transition-delay: 0.1s; }
+
+.weapon-product-card:hover .weapon-card-secondary .sec-item {
+  opacity: 0.9;
+  filter: blur(0px);
+  transform: scale(1.15);
+}
+
+/* Şişe */
+.weapon-card-bottle {
+  position: relative;
+  z-index: 2;
+  width: 96px;
+  margin-top: 0.5rem;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.weapon-bottle-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.75));
+}
+
+.weapon-product-card:hover .weapon-card-bottle {
+  transform: translateY(-22px) scale(1.04);
+}
+
+/* Ana Başlık Metni (Hover'da küçülüp yukarı kayar) */
+.weapon-card-title {
+  position: relative;
+  z-index: 2;
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #f5e6cf;
+  text-align: center;
+  margin: 1rem 0 0;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.weapon-product-card:hover .weapon-card-title {
+  transform: translateY(-38px) scale(0.84);
+}
+
+/* Alt Butonlar (Sepete Ekle & Ürünü Görüntüle) */
+.weapon-card-actions {
+  position: absolute;
+  left: 1.25rem;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  opacity: 0;
+  transform: translateY(22px);
+  pointer-events: none;
+  transition:
+    opacity 0.35s ease,
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.weapon-product-card:hover .weapon-card-actions {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+@media (max-width: 767.98px) {
+  .choose-weapon-section {
+    padding: 3.5rem 0 4.5rem;
+  }
+  .weapon-icon-wrap {
+    margin-bottom: 2.75rem;
+  }
+  .webirp-text,
+  .on-text {
+    -webkit-text-stroke: 1.5px #f5e6cf;
+  }
+  .weapon-product-card {
+    min-height: 360px;
+  }
+}

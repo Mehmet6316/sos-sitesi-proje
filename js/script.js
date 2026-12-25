@@ -439,3 +439,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateProduceParallax();
 });
+
+
+// =====================================================
+// CHOOSE YOUR WEAPON: EĞİK KARTLARIN SCROLL İLE HİZALANMASI
+// =====================================================
+document.addEventListener("DOMContentLoaded", () => {
+  const weaponCards = document.querySelectorAll(".weapon-product-card");
+  if (weaponCards.length === 0) return;
+
+  weaponCards.forEach((card) => {
+    const tilt = card.getAttribute("data-tilt") || "0";
+    card.style.setProperty("--card-tilt", `${tilt}deg`);
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-aligned");
+        } else {
+          entry.target.classList.remove("is-aligned");
+        }
+      });
+    },
+    { threshold: 0.3 }
+  );
+
+  weaponCards.forEach((card) => observer.observe(card));
+});

@@ -4,6 +4,18 @@ Bu dosya, **KÖZ & MEŞE Barbekü Sos** web sitesi projesinde yapılan tüm geli
 
 ---
 
+## [v1.3.0] - 2026-12-26
+
+### Eklenenler
+- **Weapon & Tipografi Bölümü (`#choose-weapon`):** `GLUTENSİZ` kartının altına dikey boşluk, ortalanmış çapraz kılıç (weapon) ikonu, beyaz kabartmalı `CHOOSE YOUR` metni ve ekranı kaplayan içi boş dış hatlı, kabartmalı `WEBİRP` / `ON` tipografisi eklendi (`WEBİRP` içindeki `İ` harfi `CHOOSE YOUR` metninin `Y` ve `O` harfleri arasına binecek şekilde konumlandırıldı).
+- **4'lü Yatay Sos Seçim Kartları:** `Ezilmiş Ananaslı Sriracha`, `Ezilmiş Habanero Sarımsak`, `Ezilmiş Kiraz Sarımsağı` ve `Füme Şeftali Chipotle` kartları eklendi. Başlangıçta eğik açıyla duran kartlar, sayfa kaydırıldığında yumuşak animasyonla yatay olarak hizalanır.
+- **Kart Hover Efektleri:** Kart üzerine gelindiğinde şişe yukarı kalkar, arka planda marka logosu belirir, aromayı destekleyen ikincil görseller netleşip çoğalır, başlık küçülüp yukarı kayar ve alttan `Sepete Ekle` / `Ürünü Görüntüle` butonları animasyonla belirir; imleç çekildiğinde tüm efektler başlangıç haline döner.
+
+### Kaldırılanlar
+- **İmza Koleksiyonumuz Bölümü (`#satin-alma`):** `İMZA BARBEKÜ SOSLARIMIZ` başlığı ve altındaki 4'lü eski ürün kartları tamamen kaldırıldı; menüdeki `SATIN ALMA` bağlantısı yeni 4'lü sos seçim bölümüne (`#choose-weapon`) yönlendirildi.
+
+---
+
 ## [v1.2.0] - 2026-12-21
 
 ### Eklenenler

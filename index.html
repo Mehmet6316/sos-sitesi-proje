@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
@@ -124,7 +124,7 @@
         <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
           <ul class="navbar-nav align-items-lg-center gap-lg-4 ms-auto mt-3 mt-lg-0">
             <li class="nav-item">
-              <a class="nav-link roll-link" href="#satin-alma" data-text="SATIN ALMA">
+              <a class="nav-link roll-link" href="#choose-weapon" data-text="SATIN ALMA">
                 <span class="roll-text-filled">SATIN ALMA</span>
                 <span class="roll-text-outline" aria-hidden="true">SATIN ALMA</span>
               </a>
@@ -501,150 +501,138 @@
       </div>
     </section>
 
-    <!-- 4. SATIN ALMA (ÜRÜNLER) BÖLÜMÜ -->
-    <section id="satin-alma" class="section-padding border-top border-dark-subtle">
-      <div class="container">
-        <div class="row align-items-end mb-5">
-          <div class="col-lg-8">
-            <span class="section-tag">KOLEKSİYON</span>
-            <h2 class="section-title mt-2">İMZA BARBEKÜ SOSLARIMIZ</h2>
-          </div>
-          <div class="col-lg-4 text-lg-end">
-            <p class="text-secondary mb-0">
-              Her şişe küçük partiler halinde üretilir ve numaralandırılır.
-            </p>
-          </div>
+    <!-- 3.6 WEAPON & CHOOSE YOUR WEBİRP ON + 4'LÜ SOS SEÇİM BÖLÜMÜ -->
+    <section id="choose-weapon" class="choose-weapon-section position-relative overflow-hidden">
+      <div class="container-fluid px-3 px-md-5">
+        <!-- Dikey Boşluk & Ortada Weapon İkonu -->
+        <div class="weapon-icon-wrap text-center">
+          <svg viewBox="0 0 80 80" width="64" height="64" class="weapon-emblem-svg" aria-hidden="true">
+            <g fill="none" stroke="#f5e6cf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Çapraz Kılıçlar (Weapon) -->
+              <path d="M16 64 L60 20 L66 14 L60 20" />
+              <path d="M14 54 L26 66" />
+              <path d="M12 68 L20 60" />
+              <path d="M64 64 L20 20 L14 14 L20 20" />
+              <path d="M66 54 L54 66" />
+              <path d="M68 68 L60 60" />
+              <circle cx="40" cy="40" r="5" fill="#d94e1f" stroke="#f5e6cf" stroke-width="2"/>
+            </g>
+          </svg>
         </div>
 
-        <div class="row g-4">
-          <!-- Ürün 1 -->
-          <div class="col-12 col-md-6 col-xl-3">
-            <article class="product-card h-100 d-flex flex-column">
-              <div class="product-visual">
-                <span class="product-badge">EN ÇOK SATAN</span>
-                <div class="sauce-bottle-icon">
-                  <i class="bi bi-fire"></i>
-                </div>
+        <!-- CHOOSE YOUR / WEBİRP / ON Tipografi Bloğu -->
+        <div class="weapon-typography-block text-center mx-auto">
+          <div class="choose-your-text">CHOOSE YOUR</div>
+          <div class="webirp-text" aria-label="WEBİRP">WEB<span class="webirp-i">İ</span>RP</div>
+          <div class="on-text">ON</div>
+        </div>
+
+        <!-- 4'lü Yatay Sos Seçim Kartları -->
+        <div class="row g-4 weapon-cards-row justify-content-center mt-4">
+          <!-- 1. Ezilmiş Ananaslı Sriracha -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="weapon-product-card" data-tilt="-4">
+              <div class="weapon-card-bg-logo" aria-hidden="true">KÖZ &amp; MEŞE</div>
+              <div class="weapon-card-secondary" aria-hidden="true">
+                <span class="sec-item sec-1">🍍</span>
+                <span class="sec-item sec-2">🍍</span>
+                <span class="sec-item sec-3">🌶️</span>
               </div>
-              <div class="p-4 d-flex flex-column flex-grow-1">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h3 class="h5 fw-bold mb-0">Klasik Meşe Dumanlı</h3>
-                  <span class="price-tag">249 ₺</span>
-                </div>
-                <p class="text-secondary small flex-grow-1">
-                  12 saat meşe odunu dumanında dinlendirilmiş, dengeli tatlı-ekşi klasik barbekü sosu.
-                </p>
-                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-secondary-subtle">
-                  <span class="small text-secondary">350 ml</span>
-                  <button
-                    class="btn btn-sm btn-ember add-to-cart-btn"
-                    type="button"
-                    data-id="1"
-                    data-name="Klasik Meşe Dumanlı"
-                    data-price="249"
-                  >
-                    <i class="bi bi-plus-lg me-1"></i> Sepete Ekle
-                  </button>
-                </div>
+              <div class="weapon-card-bottle">
+                <svg viewBox="0 0 120 260" class="weapon-bottle-svg" aria-hidden="true">
+                  <rect x="46" y="14" width="28" height="22" rx="4" fill="#d94e1f"/>
+                  <path d="M44 36 L76 36 L82 76 L92 104 L92 234 Q92 246 80 246 L40 246 Q28 246 28 234 L28 104 L38 76 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2.5"/>
+                  <rect x="34" y="114" width="52" height="96" rx="6" fill="#f5e6cf"/>
+                  <circle cx="60" cy="148" r="16" fill="#f4b400"/>
+                  <text x="60" y="182" text-anchor="middle" font-size="9" font-weight="700" fill="#120e0b">ANANAS</text>
+                  <text x="60" y="194" text-anchor="middle" font-size="8" font-weight="700" fill="#d94e1f">SRIRACHA</text>
+                </svg>
+              </div>
+              <h3 class="weapon-card-title">Ezilmiş Ananaslı Sriracha</h3>
+              <div class="weapon-card-actions">
+                <button type="button" class="btn btn-ember btn-sm w-100 add-to-cart" data-id="ezilmis-ananasli-sriracha" data-name="Ezilmiş Ananaslı Sriracha" data-price="185">Sepete Ekle</button>
+                <a href="#choose-weapon" class="btn btn-outline-light btn-sm w-100">Ürünü Görüntüle</a>
               </div>
             </article>
           </div>
 
-          <!-- Ürün 2 -->
-          <div class="col-12 col-md-6 col-xl-3">
-            <article class="product-card h-100 d-flex flex-column">
-              <div class="product-visual">
-                <span class="product-badge bg-danger">ACILI</span>
-                <div class="sauce-bottle-icon">
-                  <i class="bi bi-thermometer-high"></i>
-                </div>
+          <!-- 2. Ezilmiş Habanero Sarımsak -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="weapon-product-card" data-tilt="3.5">
+              <div class="weapon-card-bg-logo" aria-hidden="true">KÖZ &amp; MEŞE</div>
+              <div class="weapon-card-secondary" aria-hidden="true">
+                <span class="sec-item sec-1">🧄</span>
+                <span class="sec-item sec-2">🌶️</span>
+                <span class="sec-item sec-3">🧄</span>
               </div>
-              <div class="p-4 d-flex flex-column flex-grow-1">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h3 class="h5 fw-bold mb-0">Chipotle &amp; Köz Biber</h3>
-                  <span class="price-tag">269 ₺</span>
-                </div>
-                <p class="text-secondary small flex-grow-1">
-                  İsli chipotle biberi ve közlenmiş kapya ile damağı ısıtan cesur, karakterli lezzet.
-                </p>
-                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-secondary-subtle">
-                  <span class="small text-secondary">350 ml</span>
-                  <button
-                    class="btn btn-sm btn-ember add-to-cart-btn"
-                    type="button"
-                    data-id="2"
-                    data-name="Chipotle & Köz Biber"
-                    data-price="269"
-                  >
-                    <i class="bi bi-plus-lg me-1"></i> Sepete Ekle
-                  </button>
-                </div>
+              <div class="weapon-card-bottle">
+                <svg viewBox="0 0 120 260" class="weapon-bottle-svg" aria-hidden="true">
+                  <rect x="46" y="14" width="28" height="22" rx="4" fill="#d94e1f"/>
+                  <path d="M44 36 L76 36 L82 76 L92 104 L92 234 Q92 246 80 246 L40 246 Q28 246 28 234 L28 104 L38 76 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2.5"/>
+                  <rect x="34" y="114" width="52" height="96" rx="6" fill="#f5e6cf"/>
+                  <circle cx="60" cy="148" r="16" fill="#e65100"/>
+                  <text x="60" y="182" text-anchor="middle" font-size="9" font-weight="700" fill="#120e0b">HABANERO</text>
+                  <text x="60" y="194" text-anchor="middle" font-size="8" font-weight="700" fill="#d94e1f">SARIMSAK</text>
+                </svg>
+              </div>
+              <h3 class="weapon-card-title">Ezilmiş Habanero Sarımsak</h3>
+              <div class="weapon-card-actions">
+                <button type="button" class="btn btn-ember btn-sm w-100 add-to-cart" data-id="ezilmis-habanero-sarimsak" data-name="Ezilmiş Habanero Sarımsak" data-price="195">Sepete Ekle</button>
+                <a href="#choose-weapon" class="btn btn-outline-light btn-sm w-100">Ürünü Görüntüle</a>
               </div>
             </article>
           </div>
 
-          <!-- Ürün 3 -->
-          <div class="col-12 col-md-6 col-xl-3">
-            <article class="product-card h-100 d-flex flex-column">
-              <div class="product-visual">
-                <span class="product-badge bg-warning text-dark">TATLI &amp; İSLİ</span>
-                <div class="sauce-bottle-icon">
-                  <i class="bi bi-droplet-half"></i>
-                </div>
+          <!-- 3. Ezilmiş Kiraz Sarımsağı -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="weapon-product-card" data-tilt="-3.5">
+              <div class="weapon-card-bg-logo" aria-hidden="true">KÖZ &amp; MEŞE</div>
+              <div class="weapon-card-secondary" aria-hidden="true">
+                <span class="sec-item sec-1">🍒</span>
+                <span class="sec-item sec-2">🧄</span>
+                <span class="sec-item sec-3">🍒</span>
               </div>
-              <div class="p-4 d-flex flex-column flex-grow-1">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h3 class="h5 fw-bold mb-0">Çiçek Ballı &amp; Hardallı</h3>
-                  <span class="price-tag">279 ₺</span>
-                </div>
-                <p class="text-secondary small flex-grow-1">
-                  Anadolu çiçek balı ve tane hardalın kadifemsi uyumu. Tavuk ve kaburga için ideal.
-                </p>
-                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-secondary-subtle">
-                  <span class="small text-secondary">350 ml</span>
-                  <button
-                    class="btn btn-sm btn-ember add-to-cart-btn"
-                    type="button"
-                    data-id="3"
-                    data-name="Çiçek Ballı & Hardallı"
-                    data-price="279"
-                  >
-                    <i class="bi bi-plus-lg me-1"></i> Sepete Ekle
-                  </button>
-                </div>
+              <div class="weapon-card-bottle">
+                <svg viewBox="0 0 120 260" class="weapon-bottle-svg" aria-hidden="true">
+                  <rect x="46" y="14" width="28" height="22" rx="4" fill="#d94e1f"/>
+                  <path d="M44 36 L76 36 L82 76 L92 104 L92 234 Q92 246 80 246 L40 246 Q28 246 28 234 L28 104 L38 76 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2.5"/>
+                  <rect x="34" y="114" width="52" height="96" rx="6" fill="#f5e6cf"/>
+                  <circle cx="60" cy="148" r="16" fill="#b71c1c"/>
+                  <text x="60" y="182" text-anchor="middle" font-size="9" font-weight="700" fill="#120e0b">KİRAZ</text>
+                  <text x="60" y="194" text-anchor="middle" font-size="8" font-weight="700" fill="#b71c1c">SARIMSAĞI</text>
+                </svg>
+              </div>
+              <h3 class="weapon-card-title">Ezilmiş Kiraz Sarımsağı</h3>
+              <div class="weapon-card-actions">
+                <button type="button" class="btn btn-ember btn-sm w-100 add-to-cart" data-id="ezilmis-kiraz-sarimsagi" data-name="Ezilmiş Kiraz Sarımsağı" data-price="190">Sepete Ekle</button>
+                <a href="#choose-weapon" class="btn btn-outline-light btn-sm w-100">Ürünü Görüntüle</a>
               </div>
             </article>
           </div>
 
-          <!-- Ürün 4 -->
-          <div class="col-12 col-md-6 col-xl-3">
-            <article class="product-card h-100 d-flex flex-column">
-              <div class="product-visual">
-                <span class="product-badge bg-light text-dark">ÖZEL SERİ</span>
-                <div class="sauce-bottle-icon">
-                  <i class="bi bi-award"></i>
-                </div>
+          <!-- 4. Füme Şeftali Chipotle -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="weapon-product-card" data-tilt="4">
+              <div class="weapon-card-bg-logo" aria-hidden="true">KÖZ &amp; MEŞE</div>
+              <div class="weapon-card-secondary" aria-hidden="true">
+                <span class="sec-item sec-1">🍑</span>
+                <span class="sec-item sec-2">🔥</span>
+                <span class="sec-item sec-3">🍑</span>
               </div>
-              <div class="p-4 d-flex flex-column flex-grow-1">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h3 class="h5 fw-bold mb-0">Vişneli Meşe Rezerv</h3>
-                  <span class="price-tag">319 ₺</span>
-                </div>
-                <p class="text-secondary small flex-grow-1">
-                  Ekşi vişne özü ve meşe fıçı aromasıyla gurme et yemekleri için sınırlı üretim.
-                </p>
-                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-secondary-subtle">
-                  <span class="small text-secondary">350 ml</span>
-                  <button
-                    class="btn btn-sm btn-ember add-to-cart-btn"
-                    type="button"
-                    data-id="4"
-                    data-name="Vişneli Meşe Rezerv"
-                    data-price="319"
-                  >
-                    <i class="bi bi-plus-lg me-1"></i> Sepete Ekle
-                  </button>
-                </div>
+              <div class="weapon-card-bottle">
+                <svg viewBox="0 0 120 260" class="weapon-bottle-svg" aria-hidden="true">
+                  <rect x="46" y="14" width="28" height="22" rx="4" fill="#d94e1f"/>
+                  <path d="M44 36 L76 36 L82 76 L92 104 L92 234 Q92 246 80 246 L40 246 Q28 246 28 234 L28 104 L38 76 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2.5"/>
+                  <rect x="34" y="114" width="52" height="96" rx="6" fill="#f5e6cf"/>
+                  <circle cx="60" cy="148" r="16" fill="#ff8a50"/>
+                  <text x="60" y="182" text-anchor="middle" font-size="9" font-weight="700" fill="#120e0b">ŞEFTALİ</text>
+                  <text x="60" y="194" text-anchor="middle" font-size="8" font-weight="700" fill="#d94e1f">CHIPOTLE</text>
+                </svg>
+              </div>
+              <h3 class="weapon-card-title">Füme Şeftali Chipotle</h3>
+              <div class="weapon-card-actions">
+                <button type="button" class="btn btn-ember btn-sm w-100 add-to-cart" data-id="fume-seftali-chipotle" data-name="Füme Şeftali Chipotle" data-price="205">Sepete Ekle</button>
+                <a href="#choose-weapon" class="btn btn-outline-light btn-sm w-100">Ürünü Görüntüle</a>
               </div>
             </article>
           </div>
