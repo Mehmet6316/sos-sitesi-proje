@@ -1,0 +1,884 @@
+:root {
+  --bg-black: #070708;
+  --bg-charcoal: #101013;
+  --bg-card: #141418;
+  --ember: #e85d04;
+  --ember-hover: #f48c06;
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-black) !important;
+  color: var(--text-main);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+.bg-charcoal {
+  background-color: var(--bg-charcoal);
+}
+
+.text-ember {
+  color: var(--ember) !important;
+}
+
+.bg-ember {
+  background-color: var(--ember) !important;
+}
+
+.btn-ember {
+  background-color: var(--ember);
+  border-color: var(--ember);
+  color: #ffffff;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-ember:hover,
+.btn-ember:focus {
+  background-color: var(--ember-hover);
+  border-color: var(--ember-hover);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   1. KAMPANYA BARI (Sağdan Sola Akan)
+   ========================================= */
+.campaign-bar {
+  position: relative;
+  background: #000000;
+  color: #71717a !important;
+  border-bottom: 1px solid var(--border-subtle);
+  height: 40px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  z-index: 1040;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.campaign-bar span {
+  color: #71717a !important;
+}
+
+.campaign-bar strong {
+  color: #ffffff !important;
+}
+
+.campaign-bar.is-hidden {
+  display: none;
+}
+
+.campaign-marquee-wrapper {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  padding-right: 44px;
+}
+
+.campaign-marquee {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  animation: marquee-rtl 24s linear infinite;
+}
+
+.campaign-marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.campaign-close-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 40px;
+  width: 40px;
+  border: none;
+  background: rgba(0, 0, 0, 0.22);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.campaign-close-btn i {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.campaign-close-btn:hover {
+  background: rgba(0, 0, 0, 0.36);
+}
+
+.campaign-close-btn:hover i {
+  transform: rotate(-90deg);
+}
+
+/* =========================================
+   2. HEADER & LOGO
+   ========================================= */
+.site-header {
+  background-color: rgba(7, 7, 8, 0.92);
+  backdrop-filter: blur(12px);
+}
+
+.brand-logo {
+  text-decoration: none;
+  position: relative;
+  z-index: 1050;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+@media (min-width: 992px) {
+  .brand-logo {
+    position: absolute;
+    top: 10px;
+    left: 28px;
+  }
+}
+
+.logo-svg {
+  width: 90px;
+  height: 90px;
+  transition: transform 0.35s ease;
+}
+
+.brand-logo:hover .logo-svg {
+  transform: rotate(-6deg) scale(1.04);
+}
+
+.brand-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.65rem;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+}
+
+.brand-subtitle {
+  font-size: 0.65rem;
+  letter-spacing: 0.26em;
+  color: var(--ember);
+  font-weight: 700;
+}
+
+/* =========================================
+   3. MENÜ DİKEY KAYDIRMA ANİMASYONU
+   İçi dolu metin yukarı kayar,
+   altından dış hatları belirgin içi boş metin yükselir.
+   ========================================= */
+.roll-link {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  height: 1.6em;
+  line-height: 1.6em;
+  padding: 0 2px !important;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  color: var(--text-main) !important;
+}
+
+.roll-text-filled,
+.roll-text-outline {
+  display: block;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.roll-text-filled {
+  color: var(--text-main);
+  transform: translateY(0%);
+}
+
+.roll-text-outline {
+  position: absolute;
+  left: 2px;
+  top: 0;
+  width: 100%;
+  color: transparent;
+  -webkit-text-stroke: 1.2px var(--ember);
+  transform: translateY(100%);
+}
+
+.roll-link:hover .roll-text-filled,
+.roll-link:focus-visible .roll-text-filled,
+.btn-cart:hover .roll-text-filled,
+.btn-cart:focus-visible .roll-text-filled {
+  transform: translateY(-100%);
+}
+
+.roll-link:hover .roll-text-outline,
+.roll-link:focus-visible .roll-text-outline,
+.btn-cart:hover .roll-text-outline,
+.btn-cart:focus-visible .roll-text-outline {
+  transform: translateY(0%);
+}
+
+.cart-roll-link {
+  font-size: 1.05rem;
+  height: 1.45em;
+  line-height: 1.45em;
+}
+
+/* Sepet Butonu */
+.btn-cart {
+  background-color: transparent;
+  border: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.4rem;
+  transition: color 0.25s ease;
+}
+
+.btn-cart:hover,
+.btn-cart:focus {
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.cart-badge {
+  font-size: 0.72rem;
+}
+
+/* =========================================
+   4. HERO BÖLÜMÜ & İDDİALI MARKA CÜMLESİ
+   ========================================= */
+.hero-section {
+  position: relative;
+  min-height: calc(100vh - 125px);
+  padding: 4rem 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, rgba(232, 93, 4, 0.14) 0%, rgba(7, 7, 8, 1) 65%);
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--ember);
+  border: 1px solid rgba(232, 93, 4, 0.4);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: rgba(232, 93, 4, 0.08);
+}
+
+.hero-slogan {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.8rem, 7.5vw, 6.2rem);
+  line-height: 0.98;
+  letter-spacing: 0.03em;
+  color: var(--text-main);
+}
+
+/* İçi Boş ve Dış Hatları Belirgin "BARBEKÜ SOS" */
+.bbq-outline-text {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--ember);
+  text-shadow: 0 0 28px rgba(232, 93, 4, 0.25);
+  display: inline-block;
+}
+
+.hero-desc {
+  max-width: 620px;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* =========================================
+   5. BÖLÜMLER & KARTLAR
+   ========================================= */
+.section-padding {
+  padding: 5.5rem 0;
+}
+
+.section-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--ember);
+}
+
+.section-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  letter-spacing: 0.04em;
+  color: var(--text-main);
+}
+
+.product-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(232, 93, 4, 0.5);
+}
+
+.product-visual {
+  position: relative;
+  height: 180px;
+  background: linear-gradient(145deg, #1b1b22 0%, #0d0d10 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  background-color: var(--ember);
+  color: #ffffff;
+}
+
+.sauce-bottle-icon {
+  font-size: 3.5rem;
+  color: var(--ember);
+  opacity: 0.9;
+}
+
+.price-tag {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.55rem;
+  color: var(--ember);
+  letter-spacing: 0.04em;
+}
+
+.stat-box,
+.about-feature-card,
+.store-card,
+.contact-form {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+}
+
+.stat-number {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  color: var(--ember);
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.dark-input {
+  background-color: #0b0b0e;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text-main);
+}
+
+.dark-input:focus {
+  background-color: #0b0b0e;
+  border-color: var(--ember);
+  color: var(--text-main);
+  box-shadow: 0 0 0 0.2rem rgba(232, 93, 4, 0.2);
+}
+
+/* Mobil Uyum */
+@media (max-width: 991.98px) {
+  .roll-link {
+    font-size: 1.4rem;
+    margin: 0.25rem 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .bbq-outline-text {
+    -webkit-text-stroke: 1.5px var(--ember);
+  }
+}
+
+/* =========================================
+   6. İNTERAKTİF ÜRÜN VİTRİNİ (SHOWCASE)
+   ========================================= */
+.showcase-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashed-line {
+  width: 100%;
+  border-top: 1px dashed rgba(255, 255, 255, 0.25);
+}
+
+.dashed-line-mid {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  border-top: 1px dashed rgba(255, 255, 255, 0.2);
+  z-index: 0;
+}
+
+.showcase-no,
+.showcase-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+}
+
+.showcase-no {
+  color: var(--ember);
+}
+
+.showcase-stage {
+  min-height: 390px;
+  padding: 2rem 0;
+}
+
+.showcase-center {
+  width: 340px;
+  height: 340px;
+  z-index: 2;
+}
+
+/* Büyüyüp Küçülen Daire */
+.showcase-circle {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background-color: #f4974b;
+  opacity: 0.88;
+  animation: pulseCircle 3.4s ease-in-out infinite;
+  transition: background-color 0.4s ease;
+  z-index: 1;
+}
+
+@keyframes pulseCircle {
+  0%, 100% {
+    transform: scale(0.94);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+/* Hafif Sağa Yatık & Aşağı Yukarı Hareketli Sos Şişesi */
+.showcase-bottle {
+  position: relative;
+  z-index: 3;
+  animation: floatBottle 3.6s ease-in-out infinite;
+}
+
+.bottle-svg {
+  width: 135px;
+  height: auto;
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.75));
+}
+
+@keyframes floatBottle {
+  0%, 100% {
+    transform: rotate(9deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(9deg) translateY(-14px);
+  }
+}
+
+/* Geçiş Okları */
+.showcase-arrow {
+  position: relative;
+  z-index: 5;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(7, 7, 8, 0.85);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.showcase-arrow:hover {
+  border-color: var(--ember);
+  background-color: var(--ember);
+  transform: scale(1.08);
+}
+
+.showcase-arrow-prev {
+  margin-right: auto;
+}
+
+.showcase-arrow-next {
+  margin-left: auto;
+}
+
+/* Meyve / Sebze Karakterleri & Süslemeler */
+.showcase-props {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.prop-item {
+  position: absolute;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.65));
+}
+
+.prop-top-right {
+  top: 12px;
+  right: 8px;
+  width: 82px;
+}
+
+.prop-top-left {
+  top: 8px;
+  left: 4px;
+  width: 96px;
+}
+
+.prop-bottom-left {
+  bottom: 8px;
+  left: -10px;
+  width: 125px;
+}
+
+.prop-bottom-right {
+  bottom: 6px;
+  right: -8px;
+  width: 125px;
+}
+
+/* Yüz İfadeleri Geçişi */
+.face-expr {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.face-expr.active {
+  opacity: 1;
+}
+
+.brand-revolution-line {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(1.35rem, 2.8vw, 2.3rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  max-width: 780px;
+  padding-top: 4.5rem;
+  padding-bottom: 3rem;
+}
+
+.splatter-icon {
+  display: inline-block;
+  color: #dc2626;
+  margin: 0 0.25rem;
+}
+
+@media (max-width: 575.98px) {
+  .showcase-center {
+    width: 260px;
+    height: 280px;
+  }
+  .showcase-circle {
+    width: 200px;
+    height: 200px;
+  }
+  .bottle-svg {
+    width: 105px;
+  }
+  .prop-bottom-left,
+  .prop-bottom-right {
+    width: 95px;
+  }
+  .prop-top-right,
+  .prop-top-left {
+    width: 68px;
+  }
+}
+
+
+/* =====================================================
+   TEMİZ İÇERİK & ÜST ÜSTE BİNEN FLASH KARTLAR BÖLÜMÜ
+   ===================================================== */
+.ingredients-stack-section {
+  background-color: #080706;
+  padding: 5rem 0 7rem;
+  overflow-x: clip; /* sticky çalışması için hidden yerine clip */
+}
+
+/* Arka Plan Yüzen Meyve & Sebze Katmanı */
+.floating-produce-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.produce-item {
+  position: absolute;
+  will-change: transform;
+  transition: transform 0.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.produce-float-inner {
+  animation: produceIdleFloat 6s ease-in-out infinite;
+}
+
+.produce-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.7));
+}
+
+/* Konumlandırmalar */
+/* Sol Üst: Kiraz */
+.produce-cherry {
+  top: 4%;
+  left: 3%;
+  width: clamp(85px, 11vw, 145px);
+}
+.produce-cherry .produce-float-inner {
+  animation-duration: 5.5s;
+}
+
+/* Sol Orta: Domates */
+.produce-tomato {
+  top: 44%;
+  left: -1%;
+  width: clamp(100px, 13vw, 175px);
+}
+.produce-tomato .produce-float-inner {
+  animation-duration: 6.8s;
+  animation-delay: -1.5s;
+}
+
+/* Sol Alt Köşe (Ekrana Bitişik): Soğan */
+.produce-onion {
+  bottom: -2%;
+  left: -2%;
+  width: clamp(105px, 13.5vw, 180px);
+}
+.produce-onion .produce-float-inner {
+  animation-duration: 7.2s;
+  animation-delay: -2.4s;
+}
+
+/* Sağ Taraf (Arka Planda Bulanık & Ekrana Bitişik): Sarımsak */
+.produce-garlic {
+  top: 12%;
+  right: -2%;
+  width: clamp(95px, 12vw, 160px);
+  opacity: 0.55;
+  filter: blur(4px);
+}
+.produce-garlic .produce-float-inner {
+  animation-duration: 7.5s;
+  animation-delay: -0.8s;
+}
+
+/* Sağ Taraf: Dolma Biber */
+.produce-bell-pepper {
+  top: 26%;
+  right: 2%;
+  width: clamp(100px, 13vw, 170px);
+}
+.produce-bell-pepper .produce-float-inner {
+  animation-duration: 6.2s;
+  animation-delay: -3.1s;
+}
+
+/* Ortaya Doğru Sağ: Kırmızı Acı Biber */
+.produce-chili {
+  top: 52%;
+  right: 10%;
+  width: clamp(80px, 10vw, 135px);
+}
+.produce-chili .produce-float-inner {
+  animation-duration: 5.8s;
+  animation-delay: -1.9s;
+}
+
+/* Sağ Alt Köşe (Dolma Biberin Hemen Altında): Şeftali */
+.produce-peach {
+  bottom: 2%;
+  right: -1%;
+  width: clamp(95px, 12.5vw, 165px);
+}
+.produce-peach .produce-float-inner {
+  animation-duration: 6.6s;
+  animation-delay: -2.8s;
+}
+
+@keyframes produceIdleFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(4deg);
+  }
+}
+
+/* Ortadaki Dikey Üst Üste Binen Flash Kartlar */
+.flashcards-stack-wrapper {
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding-bottom: 4rem;
+}
+
+.flash-card {
+  position: sticky;
+  border-radius: 14px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.85);
+  transition: transform 0.3s ease;
+}
+
+/* Her kart üst üste binerken önceki başlıkların görünmesi için kademeli top değerleri */
+.flash-card-1 {
+  top: 86px;
+  z-index: 1;
+  transform: rotate(-0.8deg);
+}
+.flash-card-2 {
+  top: 144px;
+  z-index: 2;
+  transform: rotate(0.9deg);
+}
+.flash-card-3 {
+  top: 202px;
+  z-index: 3;
+  transform: rotate(-0.6deg);
+}
+.flash-card-4 {
+  top: 260px;
+  z-index: 4;
+  transform: rotate(0.4deg);
+}
+
+.flash-card-header {
+  background-color: #f5e6cf;
+  color: #120e0b;
+  border-radius: 14px 14px 0 0;
+  padding: 0.95rem 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.header-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #120e0b;
+  flex-shrink: 0;
+}
+
+.flash-card-title {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin: 0;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.flash-card-body {
+  background-color: #0d0b0a;
+  border: 1.5px solid rgba(245, 230, 207, 0.75);
+  border-top: none;
+  border-radius: 0 0 14px 14px;
+  padding: 2.25rem 2rem 2.75rem;
+  text-align: center;
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.flash-card-icon {
+  color: #f5e6cf;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flash-card-text {
+  color: #f8f3eb;
+  font-size: clamp(0.98rem, 1.5vw, 1.1rem);
+  line-height: 1.65;
+  margin: 0;
+  max-width: 42ch;
+}
+
+/* Mobil ve Tablet Uyumluluğu */
+@media (max-width: 767.98px) {
+  .ingredients-stack-section {
+    padding: 3.5rem 0 5rem;
+  }
+  .flashcards-stack-wrapper {
+    max-width: 100%;
+    gap: 1.75rem;
+  }
+  .flash-card-1 { top: 72px; }
+  .flash-card-2 { top: 122px; }
+  .flash-card-3 { top: 172px; }
+  .flash-card-4 { top: 222px; }
+
+  .flash-card-body {
+    padding: 1.75rem 1.25rem 2.1rem;
+    min-height: 240px;
+  }
+  .produce-chili {
+    right: 2%;
+  }
+}
