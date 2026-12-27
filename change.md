@@ -4,6 +4,14 @@ Bu dosya, **KÖZ & MEŞE Barbekü Sos** web sitesi projesinde yapılan tüm geli
 
 ---
 
+## [v1.9.0] - 2026-12-28
+
+### Eklenenler
+- **Toptan Satış Sayfası & Menü Bağlantısı:** Üst menüye dikey kaydırma animasyonlu `TOPTAN SATIŞ` seçeneği eklendi ve yeni oluşturulan `toptan-satis.html` sayfasına bağlandı.
+- **Toptan Satış Sayfası (`toptan-satis.html`):** İşletmeler için esnek koli seçenekleri, bayi iskontosu, hızlı sevkiyat bilgileri ve toptan fiyat teklifi formu oluşturuldu.
+
+---
+
 ## [v1.8.0] - 2026-12-27
 
 ### Eklenenler
