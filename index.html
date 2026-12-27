@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
@@ -640,165 +640,446 @@
       </div>
     </section>
 
-    <!-- 5. HAKKIMIZDA BÖLÜMÜ -->
-    <section id="hakkimizda" class="section-padding bg-charcoal border-top border-dark-subtle">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6">
-            <span class="section-tag">HAKKIMIZDA</span>
-            <h2 class="section-title mt-2 mb-4">SABIR, DUMAN VE GERÇEK MALZEME</h2>
-            <p class="text-secondary mb-4">
-              Köz &amp; Meşe, 2019 yılında tek bir bakır kazanda, gerçek meşe odunu ateşinin
-              başında doğdu. Amacımız endüstriyel, şeker şurubu dolu soslara karşı;
-              sofraya gerçek barbekü kültürünü taşıyan, katmansız ve dürüst bir lezzet sunmaktı.
-            </p>
-            <div class="row g-3">
-              <div class="col-sm-4">
-                <div class="stat-box p-3">
-                  <div class="stat-number">12 SAAT</div>
-                  <div class="stat-label">Meşe İsinde Demleme</div>
+    <!-- 3.7 BUILD YOUR 3 PACK & SAVE 150TL BÖLÜMÜ -->
+    <section id="build-pack" class="build-pack-section py-5">
+      <div class="container-fluid px-3 px-md-5">
+        <div class="build-pack-box">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <!-- SOL TARAF: Başlık & 4 Sos Seçeneği -->
+            <div class="col-12 col-lg-7">
+              <div class="build-pack-header mb-4">
+                <div class="build-your-title">BUILD YOUR</div>
+                <div class="build-pack-subrow d-flex flex-wrap align-items-center gap-2 gap-md-3 mt-2">
+                  <span class="pack-three-box">3</span>
+                  <span class="pack-word">PACK</span>
+                  <span class="pack-amp">&amp;</span>
+                  <span class="pack-save-outline">SAVE 150TL</span>
                 </div>
               </div>
-              <div class="col-sm-4">
-                <div class="stat-box p-3">
-                  <div class="stat-number">%100</div>
-                  <div class="stat-label">Doğal İçerik</div>
+
+              <!-- 4 Yatay Sos Seçeneği -->
+              <div class="row g-3 pack-options-grid">
+                <!-- 1. Ananaslı Sriracha (Sarı) -->
+                <div class="col-6 col-sm-3">
+                  <div class="pack-option-col">
+                    <h4 class="pack-option-title">Ananaslı Sriracha</h4>
+                    <button type="button" class="pack-option-card pack-card-yellow" data-sauce-id="ananas" data-sauce-name="Ananaslı Sriracha" data-sauce-color="#f4b400" data-label-top="ANANAS" data-label-bottom="SRIRACHA">
+                      <div class="pack-option-bottle">
+                        <svg viewBox="0 0 100 220" class="pack-bottle-svg" aria-hidden="true">
+                          <rect x="38" y="10" width="24" height="18" rx="3" fill="#120e0b"/>
+                          <path d="M36 28 L64 28 L70 62 L78 86 L78 198 Q78 208 68 208 L32 208 Q22 208 22 198 L22 86 L30 62 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2"/>
+                          <rect x="28" y="96" width="44" height="80" rx="5" fill="#f5e6cf"/>
+                          <circle cx="50" cy="122" r="12" fill="#f4b400"/>
+                          <text x="50" y="150" text-anchor="middle" font-size="7.5" font-weight="700" fill="#120e0b">ANANAS</text>
+                          <text x="50" y="160" text-anchor="middle" font-size="6.5" font-weight="700" fill="#d94e1f">SRIRACHA</text>
+                        </svg>
+                      </div>
+                      <span class="pack-plus-circle" aria-hidden="true">+</span>
+                    </button>
+                  </div>
                 </div>
-              </div>
-              <div class="col-sm-4">
-                <div class="stat-box p-3">
-                  <div class="stat-number">0</div>
-                  <div class="stat-label">Yapay Koruyucu</div>
+
+                <!-- 2. Habanero Sarımsak (Turuncu) -->
+                <div class="col-6 col-sm-3">
+                  <div class="pack-option-col">
+                    <h4 class="pack-option-title">Habanero Sarımsak</h4>
+                    <button type="button" class="pack-option-card pack-card-orange" data-sauce-id="habanero" data-sauce-name="Habanero Sarımsak" data-sauce-color="#e65100" data-label-top="HABANERO" data-label-bottom="SARIMSAK">
+                      <div class="pack-option-bottle">
+                        <svg viewBox="0 0 100 220" class="pack-bottle-svg" aria-hidden="true">
+                          <rect x="38" y="10" width="24" height="18" rx="3" fill="#120e0b"/>
+                          <path d="M36 28 L64 28 L70 62 L78 86 L78 198 Q78 208 68 208 L32 208 Q22 208 22 198 L22 86 L30 62 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2"/>
+                          <rect x="28" y="96" width="44" height="80" rx="5" fill="#f5e6cf"/>
+                          <circle cx="50" cy="122" r="12" fill="#e65100"/>
+                          <text x="50" y="150" text-anchor="middle" font-size="7.5" font-weight="700" fill="#120e0b">HABANERO</text>
+                          <text x="50" y="160" text-anchor="middle" font-size="6.5" font-weight="700" fill="#d94e1f">SARIMSAK</text>
+                        </svg>
+                      </div>
+                      <span class="pack-plus-circle" aria-hidden="true">+</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 3. Kiraz Sarımsak (Kırmızı) -->
+                <div class="col-6 col-sm-3">
+                  <div class="pack-option-col">
+                    <h4 class="pack-option-title">Kiraz Sarımsak</h4>
+                    <button type="button" class="pack-option-card pack-card-red" data-sauce-id="kiraz" data-sauce-name="Kiraz Sarımsak" data-sauce-color="#c62828" data-label-top="KİRAZ" data-label-bottom="SARIMSAK">
+                      <div class="pack-option-bottle">
+                        <svg viewBox="0 0 100 220" class="pack-bottle-svg" aria-hidden="true">
+                          <rect x="38" y="10" width="24" height="18" rx="3" fill="#120e0b"/>
+                          <path d="M36 28 L64 28 L70 62 L78 86 L78 198 Q78 208 68 208 L32 208 Q22 208 22 198 L22 86 L30 62 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2"/>
+                          <rect x="28" y="96" width="44" height="80" rx="5" fill="#f5e6cf"/>
+                          <circle cx="50" cy="122" r="12" fill="#c62828"/>
+                          <text x="50" y="150" text-anchor="middle" font-size="7.5" font-weight="700" fill="#120e0b">KİRAZ</text>
+                          <text x="50" y="160" text-anchor="middle" font-size="6.5" font-weight="700" fill="#c62828">SARIMSAK</text>
+                        </svg>
+                      </div>
+                      <span class="pack-plus-circle" aria-hidden="true">+</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 4. Şeftali Chipotle (Açık Turuncu) -->
+                <div class="col-6 col-sm-3">
+                  <div class="pack-option-col">
+                    <h4 class="pack-option-title">Şeftali Chipotle</h4>
+                    <button type="button" class="pack-option-card pack-card-peach" data-sauce-id="seftali" data-sauce-name="Şeftali Chipotle" data-sauce-color="#ff8a50" data-label-top="ŞEFTALİ" data-label-bottom="CHIPOTLE">
+                      <div class="pack-option-bottle">
+                        <svg viewBox="0 0 100 220" class="pack-bottle-svg" aria-hidden="true">
+                          <rect x="38" y="10" width="24" height="18" rx="3" fill="#120e0b"/>
+                          <path d="M36 28 L64 28 L70 62 L78 86 L78 198 Q78 208 68 208 L32 208 Q22 208 22 198 L22 86 L30 62 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2"/>
+                          <rect x="28" y="96" width="44" height="80" rx="5" fill="#f5e6cf"/>
+                          <circle cx="50" cy="122" r="12" fill="#ff8a50"/>
+                          <text x="50" y="150" text-anchor="middle" font-size="7.5" font-weight="700" fill="#120e0b">ŞEFTALİ</text>
+                          <text x="50" y="160" text-anchor="middle" font-size="6.5" font-weight="700" fill="#d94e1f">CHIPOTLE</text>
+                        </svg>
+                      </div>
+                      <span class="pack-plus-circle" aria-hidden="true">+</span>
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="about-feature-card p-4 p-md-5">
-              <h3 class="h4 fw-bold mb-3 text-ember">Neden Köz &amp; Meşe?</h3>
-              <ul class="list-unstyled d-flex flex-column gap-3 mb-0 text-secondary">
-                <li class="d-flex gap-3">
-                  <i class="bi bi-check-circle-fill text-ember fs-5"></i>
-                  <span>Güneşte olgunlaşmış yerli domates ve doğal üzüm pekmezi kullanılır.</span>
-                </li>
-                <li class="d-flex gap-3">
-                  <i class="bi bi-check-circle-fill text-ember fs-5"></i>
-                  <span>Sıvı duman (liquid smoke) yerine gerçek meşe odunu közüyle tütsülenir.</span>
-                </li>
-                <li class="d-flex gap-3">
-                  <i class="bi bi-check-circle-fill text-ember fs-5"></i>
-                  <span>Vegan ve glütensiz seçenekleriyle her sofraya uyum sağlar.</span>
-                </li>
-              </ul>
+
+            <!-- SAĞ TARAF: Açık Gri Büyük Daire, 3 Şişe Silüeti & Buton -->
+            <div class="col-12 col-lg-5 d-flex justify-content-center">
+              <div class="pack-circle-stage">
+                <div class="pack-silhouettes-wrap">
+                  <!-- Slot 0 (Sol Arka) -->
+                  <div class="pack-slot pack-slot-left" data-slot="0">
+                    <button type="button" class="slot-remove-btn" aria-label="Şişeyi kaldır">&times;</button>
+                    <div class="slot-ring"></div>
+                    <svg viewBox="0 0 100 220" class="slot-outline-svg" aria-hidden="true">
+                      <path d="M38 10 H62 V28 L70 62 L78 86 V198 Q78 208 68 208 H32 Q22 208 22 198 V86 L30 62 L38 28 Z" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-dasharray="6 5"/>
+                    </svg>
+                    <div class="slot-filled-bottle"></div>
+                  </div>
+
+                  <!-- Slot 1 (Orta Ön) -->
+                  <div class="pack-slot pack-slot-center" data-slot="1">
+                    <button type="button" class="slot-remove-btn" aria-label="Şişeyi kaldır">&times;</button>
+                    <div class="slot-ring"></div>
+                    <svg viewBox="0 0 100 220" class="slot-outline-svg" aria-hidden="true">
+                      <path d="M38 10 H62 V28 L70 62 L78 86 V198 Q78 208 68 208 H32 Q22 208 22 198 V86 L30 62 L38 28 Z" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2" stroke-dasharray="6 5"/>
+                    </svg>
+                    <div class="slot-filled-bottle"></div>
+                  </div>
+
+                  <!-- Slot 2 (Sağ Arka) -->
+                  <div class="pack-slot pack-slot-right" data-slot="2">
+                    <button type="button" class="slot-remove-btn" aria-label="Şişeyi kaldır">&times;</button>
+                    <div class="slot-ring"></div>
+                    <svg viewBox="0 0 100 220" class="slot-outline-svg" aria-hidden="true">
+                      <path d="M38 10 H62 V28 L70 62 L78 86 V198 Q78 208 68 208 H32 Q22 208 22 198 V86 L30 62 L38 28 Z" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-dasharray="6 5"/>
+                    </svg>
+                    <div class="slot-filled-bottle"></div>
+                  </div>
+                </div>
+
+                <!-- Alt Aksiyon Butonu -->
+                <button type="button" id="packSubmitBtn" class="pack-submit-btn" disabled data-text="SEPETE EKLE 150 TL">
+                  <span class="pack-btn-front">3 TANE DAHA EKLE</span>
+                  <span class="pack-btn-back" aria-hidden="true">SEPETE EKLE 150 TL</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. MAĞAZALARIMIZ BÖLÜMÜ -->
-    <section id="magazalarimiz" class="section-padding border-top border-dark-subtle">
-      <div class="container">
-        <div class="text-center mb-5">
-          <span class="section-tag">SATIŞ NOKTALARI</span>
-          <h2 class="section-title mt-2">MAĞAZALARIMIZ</h2>
-          <p class="text-secondary mx-auto" style="max-width: 560px;">
-            Soslarımızı tadabileceğiniz ve doğrudan temin edebileceğiniz deneyim noktalarımız.
+    <!-- 3.8 MÜHÜR KÖZ & MEŞE DEV MARKA MÜHÜRÜ -->
+    <section id="brand-seal" class="brand-seal-section py-5">
+      <div class="container-fluid px-2 px-md-4 text-center">
+        <div class="brand-seal-lockup mx-auto" aria-label="MÜHÜR KÖZ & MEŞE">
+          <svg viewBox="0 0 1200 280" class="brand-seal-svg" role="img" aria-label="MÜHÜR KÖZ & MEŞE">
+            <defs>
+              <path id="brandSealArc" d="M 55 235 Q 600 45 1145 235" />
+            </defs>
+            <text class="brand-seal-arc-text">
+              <textPath href="#brandSealArc" startOffset="50%" text-anchor="middle">
+                MÜ<tspan dx="-20">H</tspan>ÜR KÖZ &amp; ME<tspan dx="-20">Ş</tspan>E
+              </textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.9 HİKAYE & KAYDIRMALI KILAVUZ BÖLÜMÜ (01 - 03) -->
+    <section id="story-guide" class="story-guide-section">
+      <!-- Üst Dikey Metin Bloğu (Mühür Köz & Meşe'nin hemen altında, kılavuzun dışında) -->
+      <div class="container py-5">
+        <div class="story-intro-block mx-auto text-center">
+          <p class="story-intro-sand mb-2">
+            Az miktarda barbekü sosu üretiyoruz çünkü çok miktarda üretilen soslar hüzünlü bir tada sahip.
+          </p>
+          <p class="story-intro-white mb-0">
+            Sıkıcı barbeküye son veriyoruz.
           </p>
         </div>
+      </div>
 
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div class="store-card p-4 h-100">
-              <span class="badge bg-ember mb-3">İSTANBUL</span>
-              <h3 class="h5 fw-bold">Kadıköy Moda Atölye</h3>
-              <p class="text-secondary small mb-3">
-                Caferağa Mah. Moda Cad. No: 48/A, Kadıköy / İstanbul
-              </p>
-              <p class="small mb-0 text-light-emphasis">
-                <i class="bi bi-clock me-2 text-ember"></i>Her gün 10:00 - 21:00
-              </p>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="store-card p-4 h-100">
-              <span class="badge bg-ember mb-3">ANKARA</span>
-              <h3 class="h5 fw-bold">Çankaya Gurme Noktası</h3>
-              <p class="text-secondary small mb-3">
-                Tunalı Hilmi Cad. Bülten Sok. No: 14, Çankaya / Ankara
-              </p>
-              <p class="small mb-0 text-light-emphasis">
-                <i class="bi bi-clock me-2 text-ember"></i>Pzt - Cmt 10:00 - 20:00
-              </p>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="store-card p-4 h-100">
-              <span class="badge bg-ember mb-3">İZMİR</span>
-              <h3 class="h5 fw-bold">Alsancak Tadım Evi</h3>
-              <p class="text-secondary small mb-3">
-                Kıbrıs Şehitleri Cad. 1480. Sok. No: 7, Konak / İzmir
-              </p>
-              <p class="small mb-0 text-light-emphasis">
-                <i class="bi bi-clock me-2 text-ember"></i>Her gün 11:00 - 21:30
-              </p>
-            </div>
+      <div class="story-sticky-viewport">
+
+        <!-- Arka Plan Şeffaf Sarımsak Karakteri -->
+        <div class="story-garlic-layer" id="storyGarlic" aria-hidden="true">
+          <div class="story-garlic-float">
+            <svg viewBox="0 0 200 220" class="story-garlic-svg">
+              <defs>
+                <radialGradient id="storyGarlicGrad" cx="42%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#fff8f0"/>
+                  <stop offset="60%" stop-color="#e5d3c0"/>
+                  <stop offset="100%" stop-color="#8c7a6b"/>
+                </radialGradient>
+              </defs>
+              <path d="M100 18 Q108 52 142 78 Q170 104 162 148 Q152 188 100 190 Q48 188 38 148 Q30 104 58 78 Q92 52 100 18 Z" fill="url(#storyGarlicGrad)"/>
+              <path d="M100 28 Q74 96 76 184" stroke="rgba(100,82,68,0.28)" stroke-width="2.5" fill="none"/>
+              <path d="M100 28 Q126 96 124 184" stroke="rgba(100,82,68,0.28)" stroke-width="2.5" fill="none"/>
+              <!-- Eşzamanlı Organik Gözler -->
+              <g class="garlic-eyes">
+                <g class="garlic-eye-left">
+                  <ellipse cx="80" cy="116" rx="9" ry="11" fill="#14110f"/>
+                  <circle cx="82" cy="113" r="3" fill="#ffffff"/>
+                </g>
+                <g class="garlic-eye-right">
+                  <ellipse cx="120" cy="116" rx="9" ry="11" fill="#14110f"/>
+                  <circle cx="122" cy="113" r="3" fill="#ffffff"/>
+                </g>
+              </g>
+              <path d="M90 138 Q100 146 110 138" stroke="#14110f" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- 7. İLETİŞİM BÖLÜMÜ -->
-    <section id="iletisim" class="section-padding bg-charcoal border-top border-dark-subtle">
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-5">
-            <span class="section-tag">İLETİŞİM</span>
-            <h2 class="section-title mt-2 mb-3">BİZİMLE İLETİŞİME GEÇİN</h2>
-            <p class="text-secondary mb-4">
-              Toptan sipariş, restoran iş birlikleri veya sorularınız için bize yazabilirsiniz.
-            </p>
-            <div class="d-flex flex-column gap-3 text-secondary">
-              <div><i class="bi bi-envelope-fill text-ember me-2"></i> merhaba@kozvemese.com</div>
-              <div><i class="bi bi-telephone-fill text-ember me-2"></i> +90 (216) 555 01 99</div>
-              <div><i class="bi bi-geo-alt-fill text-ember me-2"></i> Kadıköy, İstanbul</div>
-            </div>
-          </div>
-          <div class="col-lg-7">
-            <form id="contactForm" class="contact-form p-4 p-md-5">
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="contactName" class="form-label small text-secondary">Adınız Soyadınız</label>
-                  <input type="text" class="form-control dark-input" id="contactName" required />
-                </div>
-                <div class="col-md-6">
-                  <label for="contactEmail" class="form-label small text-secondary">E-posta Adresiniz</label>
-                  <input type="email" class="form-control dark-input" id="contactEmail" required />
-                </div>
-                <div class="col-12">
-                  <label for="contactMessage" class="form-label small text-secondary">Mesajınız</label>
-                  <textarea class="form-control dark-input" id="contactMessage" rows="4" required></textarea>
-                </div>
-                <div class="col-12">
-                  <button type="submit" class="btn btn-ember px-4 py-2 fw-semibold">
-                    MESAJ GÖNDER
-                  </button>
-                  <span id="contactFeedback" class="ms-3 small text-success d-none">
-                    Mesajınız alındı! En kısa sürede dönüş yapacağız.
-                  </span>
-                </div>
+        <!-- Elips Kesikli Kılavuz Çizgisi -->
+        <div class="story-guide-arc-wrap" aria-hidden="true">
+          <svg viewBox="0 0 1400 120" preserveAspectRatio="none" class="story-guide-arc-svg">
+            <path d="M 0 95 Q 700 15 1400 95" fill="none" stroke="rgba(245, 230, 207, 0.45)" stroke-width="2.5" stroke-dasharray="10 10"/>
+          </svg>
+        </div>
+
+        <!-- Yatayda Sağdan Sola Kayan 01 - 02 - 03 Blokları -->
+        <div class="story-track-viewport">
+          <div class="story-track" id="storyTrack">
+            <!-- 01 -->
+            <article class="story-step-item">
+              <div class="story-step-num">01</div>
+              <div class="story-step-pill">
+                <span class="pill-dot"></span>
+                <span class="pill-label">Küçük partiler</span>
+                <span class="pill-dot"></span>
               </div>
-            </form>
+              <p class="story-step-text">
+                Az miktarda üretim. Konveyör bant yok, sadece yavaş yavaş kısık ateşte pişirme, sürekli tadım kontrolü ve Doug'un sanki ona borçluymuş gibi başında beklemesi.
+              </p>
+            </article>
+
+            <!-- 02 -->
+            <article class="story-step-item">
+              <div class="story-step-num">02</div>
+              <div class="story-step-pill">
+                <span class="pill-dot"></span>
+                <span class="pill-label">Gerçek malzemeler</span>
+                <span class="pill-dot"></span>
+              </div>
+              <p class="story-step-text">
+                Gerçek meyve. Taze biberler. Toz yok. Şurup yok. Kısayol yok. Meyveler doğranıyor, biberler dilimleniyor, baharatlar elle karıştırılıyor.
+              </p>
+            </article>
+
+            <!-- 03 -->
+            <article class="story-step-item story-step-third">
+              <div class="story-step-num">03</div>
+              <div class="story-step-pill">
+                <span class="pill-dot"></span>
+                <span class="pill-label">Ha, bu mu?</span>
+                <span class="pill-dot"></span>
+              </div>
+              <p class="story-step-text">
+                Philly Acı Sos Festivali 2026 — “Philadelphia Cheesesteak'e En İyi Sos” (2.lik). İlk etkinliğimiz için hiç de fena değil.
+              </p>
+
+              <!-- 3. Bölüm Metni Üzerine Yükselen REVBENE & Sol Alt Satırda WEBS -->
+              <div class="revbene-webs-overlay" id="revbeneOverlay" aria-hidden="true">
+                <div class="revbene-word">REVBENE</div>
+                <div class="webs-word">WEBS</div>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
-  </main>
+
 
   <!-- FOOTER -->
-  <footer class="py-4 border-top border-dark-subtle text-center text-secondary small">
-    <div class="container">
-      <p class="mb-0">&copy; 2026 KÖZ &amp; MEŞE Artisan BBQ. Tüm hakları saklıdır.</p>
+    <!-- 3.10 SOS REKLAMI & SÜREKLİ AKAN VİDEO ŞERİDİ -->
+    <section id="sos-reklami" class="sos-reklami-section py-5">
+      <div class="video-marquee-viewport">
+        <div class="video-marquee-track">
+          <!-- Grup 1 -->
+          <div class="video-marquee-group">
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 1 Ates.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 2 Sise.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 3 Mangal.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 4 Sofra.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+          </div>
+          <!-- Grup 2 (Kesintisiz döngü için) -->
+          <div class="video-marquee-group" aria-hidden="true">
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 1 Ates.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 2 Sise.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 3 Mangal.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 4 Sofra.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <footer id="footer" class="site-footer py-5">
+    <div class="container-fluid px-3 px-md-5">
+      <div class="row g-4 align-items-stretch">
+        <!-- 1. Sol: Elips Köşeli Logo Karesi -->
+        <div class="col-12 col-md-6 col-lg-2 d-flex">
+          <div class="footer-logo-box w-100">
+            <svg viewBox="0 0 120 120" width="92" height="92" aria-label="KÖZ & MEŞE Logo">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#f5e6cf" stroke-width="2" stroke-dasharray="5 4"/>
+              <path d="M60 22 C46 42 42 62 60 88 C78 62 74 42 60 22 Z" fill="#d94e1f"/>
+              <text x="60" y="64" text-anchor="middle" font-family="Oswald, sans-serif" font-size="17" font-weight="800" fill="#f5e6cf">KÖZ &amp; MEŞE</text>
+              <text x="60" y="80" text-anchor="middle" font-family="Oswald, sans-serif" font-size="9" font-weight="700" fill="#f5e6cf" letter-spacing="2">ARTISAN BBQ</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 2. Orta-Sol: Kesikli Çizgili Dikey Menü -->
+        <div class="col-12 col-md-6 col-lg-3 d-flex">
+          <nav class="footer-nav-list w-100" aria-label="Alt Menü">
+            <a href="#choose-weapon" class="footer-nav-item">
+              <span>MAĞAZA</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#build-pack" class="footer-nav-item">
+              <span>PERAKENDECİ OLUN</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#story-guide" class="footer-nav-item">
+              <span>HAKKINDA</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#temiz-icerik" class="footer-nav-item">
+              <span>SSS</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#footer" class="footer-nav-item">
+              <span>İLETİŞİM</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- 3. Orta-Sağ: Köz & Meşe Kulübüne Katılın & E-posta -->
+        <div class="col-12 col-lg-5 d-flex flex-column justify-content-between">
+          <div>
+            <h3 class="footer-club-title">KÖZ &amp; MEŞE KULÜBÜNE KATILIN</h3>
+            <p class="footer-club-desc">
+              Yeni lezzetler. Stok yenilemeleri. Muhteşem tarifler. Yeni ürünler.
+            </p>
+          </div>
+
+          <form class="footer-email-form" onsubmit="event.preventDefault();">
+            <input type="email" class="footer-email-input" placeholder="E-postanız..." aria-label="E-posta adresiniz" required>
+            <button type="submit" class="footer-email-btn" aria-label="Gönder">
+              <span class="email-arrow-icon" aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- 4. Sağ: Instagram & Facebook -->
+        <div class="col-12 col-lg-2 d-flex flex-row flex-lg-column gap-3">
+          <a href="#" class="footer-social-btn flex-grow-1" aria-label="Instagram">
+            <span class="social-icon-wrap"><i class="bi bi-instagram"></i></span>
+          </a>
+          <a href="#" class="footer-social-btn flex-grow-1" aria-label="Facebook">
+            <span class="social-icon-wrap"><i class="bi bi-facebook"></i></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small mt-4 pt-3" style="border-top: 1px dashed rgba(245, 230, 207, 0.3);">
+        <span>&copy; 2026 . KÖZ &amp; MEŞE. Tüm hakları saklıdır.</span>
+        <span>Web sitesi tarafından Dikkat Çekici</span>
+      </div>
     </div>
   </footer>
 

@@ -468,3 +468,162 @@ document.addEventListener("DOMContentLoaded", () => {
 
   weaponCards.forEach((card) => observer.observe(card));
 });
+
+
+// =====================================================
+// BUILD YOUR 3 PACK & SAVE 150TL ETKİLEŞİMİ
+// =====================================================
+document.addEventListener("DOMContentLoaded", () => {
+  const optionCards = document.querySelectorAll(".pack-option-card");
+  const slots = document.querySelectorAll(".pack-slot");
+  const submitBtn = document.getElementById("packSubmitBtn");
+  if (optionCards.length === 0 || slots.length === 0 || !submitBtn) return;
+
+  const btnFront = submitBtn.querySelector(".pack-btn-front");
+  const selectedSauces = [null, null, null];
+
+  function createBottleSvg(sauce) {
+    return `
+      <svg viewBox="0 0 100 220" class="pack-bottle-svg" aria-hidden="true">
+        <rect x="38" y="10" width="24" height="18" rx="3" fill="#120e0b"/>
+        <path d="M36 28 L64 28 L70 62 L78 86 L78 198 Q78 208 68 208 L32 208 Q22 208 22 198 L22 86 L30 62 Z" fill="#181412" stroke="#f5e6cf" stroke-width="2"/>
+        <rect x="28" y="96" width="44" height="80" rx="5" fill="#f5e6cf"/>
+        <circle cx="50" cy="122" r="12" fill="${sauce.color}"/>
+        <text x="50" y="150" text-anchor="middle" font-size="7.5" font-weight="700" fill="#120e0b">${sauce.labelTop}</text>
+        <text x="50" y="160" text-anchor="middle" font-size="6.5" font-weight="700" fill="${sauce.color}">${sauce.labelBottom}</text>
+      </svg>
+    `;
+  }
+
+  function syncUI() {
+    const filledCount = selectedSauces.filter(Boolean).length;
+    const remaining = 3 - filledCount;
+
+    optionCards.forEach((card) => {
+      const id = card.getAttribute("data-sauce-id");
+      const isAlreadySelected = selectedSauces.some((s) => s && s.id === id);
+      card.classList.toggle("is-selected", isAlreadySelected);
+    });
+
+    if (remaining === 0) {
+      submitBtn.disabled = false;
+      if (btnFront) btnFront.textContent = "SEPETE EKLE 150 TL";
+    } else {
+      submitBtn.disabled = true;
+      if (btnFront) btnFront.textContent = `${remaining} TANE DAHA EKLE`;
+    }
+  }
+
+  optionCards.forEach((card) => {
+    card.addEventListener("click", () => {
+      const id = card.getAttribute("data-sauce-id");
+      if (selectedSauces.some((s) => s && s.id === id)) return;
+
+      const emptyIndex = selectedSauces.findIndex((s) => s === null);
+      if (emptyIndex === -1) return;
+
+      const sauce = {
+        id,
+        name: card.getAttribute("data-sauce-name"),
+        color: card.getAttribute("data-sauce-color"),
+        labelTop: card.getAttribute("data-label-top"),
+        labelBottom: card.getAttribute("data-label-bottom"),
+      };
+
+      selectedSauces[emptyIndex] = sauce;
+      const slot = slots[emptyIndex];
+      const bottleContainer = slot.querySelector(".slot-filled-bottle");
+
+      slot.style.setProperty("--slot-color", sauce.color);
+      bottleContainer.innerHTML = createBottleSvg(sauce);
+      slot.classList.remove("is-removing");
+      slot.classList.add("is-filled");
+
+      syncUI();
+    });
+  });
+
+  slots.forEach((slot, index) => {
+    const removeBtn = slot.querySelector(".slot-remove-btn");
+    if (!removeBtn) return;
+
+    removeBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!selectedSauces[index]) return;
+
+      slot.classList.add("is-removing");
+      setTimeout(() => {
+        selectedSauces[index] = null;
+        slot.classList.remove("is-filled", "is-removing");
+        slot.querySelector(".slot-filled-bottle").innerHTML = "";
+        syncUI();
+      }, 250);
+    });
+  });
+
+  submitBtn.addEventListener("click", () => {
+    if (selectedSauces.some((s) => s === null)) return;
+    const names = selectedSauces.map((s) => s.name).join(", ");
+    const tempBtn = document.createElement("button");
+    tempBtn.className = "add-to-cart d-none";
+    tempBtn.setAttribute("data-id", `ozel-3lu-paket-${selectedSauces.map((s) => s.id).join("-")}`);
+    tempBtn.setAttribute("data-name", `Özel 3'lü Paket (${names})`);
+    tempBtn.setAttribute("data-price", "150");
+    document.body.appendChild(tempBtn);
+    tempBtn.click();
+    tempBtn.remove();
+  });
+
+  syncUI();
+});
+
+
+// =====================================================
+// HİKAYE & KAYDIRMALI KILAVUZ BÖLÜMÜ (01 - 03)
+// =====================================================
+document.addEventListener("DOMContentLoaded", () => {
+  const section = document.getElementById("story-guide");
+  const track = document.getElementById("storyTrack");
+  const garlic = document.getElementById("storyGarlic");
+  const revbene = document.getElementById("revbeneOverlay");
+  if (!section || !track) return;
+
+  function updateStoryScroll() {
+    const rect = section.getBoundingClientRect();
+    const totalScrollable = section.offsetHeight - window.innerHeight;
+    if (totalScrollable <= 0) return;
+
+    const scrolled = Math.min(Math.max(-rect.top, 0), totalScrollable);
+    const progress = scrolled / totalScrollable; // 0 -> 1
+
+    // 1. Seçenekler ekrana tam oturduktan sonra (progress > 0.18) sağdan sola kayma başlar
+    const horizontalProgress = progress <= 0.18 ? 0 : (progress - 0.18) / 0.82;
+    const maxShift = window.innerWidth * 2;
+    const translateX = -horizontalProgress * maxShift;
+    track.style.transform = `translate3d(${translateX.toFixed(1)}px, 0, 0)`;
+
+    // 2. Sarımsak dikey hareketi: yukarı kaydırınca az bir şey yukarı çıkar, aşağı kaydırınca eski yerine döner
+    if (garlic) {
+      const garlicY = -55 + progress * 55;
+      garlic.style.transform = `translate(-50%, calc(-50% + ${garlicY.toFixed(1)}px))`;
+    }
+
+    // 3. 3. bölüm alanına girildiğinde REVBENE aşağıdan yukarıya yükselir, devamında sol köşede WEBS belirir
+    if (revbene) {
+      if (progress >= 0.78) {
+        revbene.classList.add("is-visible");
+        const subProgress = Math.min((progress - 0.78) / 0.22, 1);
+        const yOffset = -56 + subProgress * 14; // kaydırma esnasında aşağıya doğru hareket ederek metnin üzerine biner
+        revbene.style.transform = `translate(-50%, ${yOffset.toFixed(1)}%) rotate(-1.5deg)`;
+        revbene.classList.toggle("show-webs", progress >= 0.9);
+      } else {
+        revbene.classList.remove("is-visible", "show-webs");
+        revbene.style.transform = "translate(-50%, 160%) rotate(-1.5deg)";
+      }
+    }
+  }
+
+  window.addEventListener("scroll", updateStoryScroll, { passive: true });
+  window.addEventListener("resize", updateStoryScroll, { passive: true });
+  updateStoryScroll();
+});

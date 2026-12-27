@@ -4,6 +4,60 @@ Bu dosya, **KÖZ & MEŞE Barbekü Sos** web sitesi projesinde yapılan tüm geli
 
 ---
 
+## [v1.8.0] - 2026-12-27
+
+### Eklenenler
+- **Yeni Footer Bölümü (`#footer`):** Solda elips köşeli logo karesi, yanında başı/sonu ve araları kesikli çizgili hover oklu 5'li dikey menü (`MAĞAZA`, `PERAKENDECİ OLUN`, `HAKKINDA`, `SSS`, `İLETİŞİM`), ortada kabartmalı `KÖZ & MEŞE KULÜBÜNE KATILIN` başlığı ile kesikli e-posta kutusu ve kesikli dairesel ok butonu, sağda ise beyaz çerçeveli, hover'da beyaz arka plan / siyah ikon ve yana kayma efektli Instagram ve Facebook butonları eklendi.
+
+---
+
+## [v1.7.0] - 2026-12-27
+
+### Eklenenler
+- **Sos Reklamı & Sürekli Akan Video Şeridi (`#sos-reklami`):** İki yanında çivi noktaları bulunan beyaz elips köşeli `SOS REKLAMI` başlığı ve altında `Koz Mese 1 Ates.mp4`, `Koz Mese 2 Sise.mp4`, `Koz Mese 3 Mangal.mp4`, `Koz Mese 4 Sofra.mp4` videolarını içeren, sağdan sola kesintisiz dönen 4'lü dikey elips köşeli video şeridi eklendi.
+
+---
+
+## [v1.6.2] - 2026-12-27
+
+### Kaldırılanlar
+- **İletişim Bölümü (`#iletisim`):** İletişim formu ve bölümü `index.html` dosyasından tamamen kaldırıldı.
+
+---
+
+## [v1.6.1] - 2026-12-27
+
+### Kaldırılanlar
+- **Hakkımızda & Mağazalarımız Bölümleri:** `#hakkimizda` (Hakkımızda ve altındaki seçenekler) ile `#magazalarimiz` (Satış Noktaları ve Mağazalarımız) bölümleri `index.html` dosyasından tamamen kaldırıldı.
+
+---
+
+## [v1.6.0] - 2026-12-27
+
+### Eklenenler
+- **Hikaye & Kaydırmalı Kılavuz Bölümü (`#story-guide`):** `MÜHÜR KÖZ & MEŞE` bölümünün altına dikey formatta koyu kum beji ve beyaz marka metni, ortalanmış elips kesikli kılavuz çizgisi ve sayfa kaydırma hareketiyle sağdan sola kayan `01` (*Küçük partiler*), `02` (*Gerçek malzemeler*) ve `03` (*Ha, bu mu?*) hikaye blokları eklendi.
+- **Şeffaf Sarımsak Karakteri:** Kılavuzun arkasında şeffaf katmanda süzülen, eşzamanlı ve organik göz kırpma animasyonuna sahip sarımsak karakteri eklendi; yukarı kaydırıldığında üst metnin yanına yükselir, aşağı kaydırıldığında kılavuzun arkasına geri döner.
+- **REVBENE WEBS Çapraz Katmanı:** Kaydırma 3. bölüme ulaştığında ekranın altından hafif çapraz açıyla yükselen `REVBENE` ve devamında altında beliren `WEBS` yazısı eklendi; 2. bölüme geri dönüldüğünde gizlenir.
+
+---
+
+## [v1.5.0] - 2026-12-26
+
+### Eklenenler
+- **Dev Marka Mührü (`#brand-seal`):** 3'lü paket oluşturucunun hemen altına dikey boşlukla ortalanmış, maksimum boyutta, içi dolu beyaz ve kabartmalı `MÜHÜR KÖZ & MEŞE` tipografisi eklendi; `MÜHÜR` kelimesinde `Ü` ile `H`, `MEŞE` kelimesinde `E` ile `Ş` harfleri iç içe geçecek şekilde konumlandırıldı.
+
+---
+
+## [v1.4.0] - 2026-12-26
+
+### Eklenenler
+- **Build Your 3 Pack & Save 150TL Bölümü (`#build-pack`):** 4'lü sos seçim kartlarının hemen altına kesikli çerçeveli, hafif elips köşeli ve gri arka planlı interaktif 3'lü paket oluşturucu eklendi.
+- **Sol Panel (4 Sos Seçeneği):** Kabartmalı `BUILD YOUR`, beyaz elips köşeli kare içinde siyah `3`, `PACK &` ve içi boş dış hatlı `SAVE 150TL` başlıklarının altında sarı (`Ananaslı Sriracha`), turuncu (`Habanero Sarımsak`), kırmızı (`Kiraz Sarımsak`) ve açık turuncu (`Şeftali Chipotle`) dikdörtgen kutular, hover'da büyüyen şişeler ve altlarında beyaz daire içinde `+` butonları oluşturuldu.
+- **Sağ Panel (Büyük Daire & 3 Şişe Silüeti):** Açık gri büyük daire içine ortadaki önde, yanlardakiler arkada kalacak şekilde 3 kesikli şişe silüeti yerleştirildi. Sol taraftan seçilen her farklı sos, soldan sağa doğru kendi renginde halka animasyonuyla silüeti doldurur; üstteki siyah-beyaz `×` butonuyla yumuşak animasyonla kaldırılabilir.
+- **Dinamik Sepete Ekle Butonu:** 3 şişe seçilmeden pasif (`3 TANE DAHA EKLE`) kalan buton, 3 şişe tamamlandığında aktifleşerek `SEPETE EKLE 150 TL` olur ve hover'da dikey kaydırma animasyonuyla siyah arka plan / beyaz yazı görünümüne geçer.
+
+---
+
 ## [v1.3.0] - 2026-12-26
 
 ### Eklenenler
