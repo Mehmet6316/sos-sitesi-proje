@@ -50,8 +50,43 @@
   </header>
 
   <!-- Toptan Satış Ana İçerik -->
-  <main class="py-5">
-    <div class="container py-4">
+  <main>
+    <!-- Güneş Küresi & Eğik->Düz Fotoğraflar Bölümü (Efektler sadece bu div ile sınırlı) -->
+    <div id="wholesaleHeroShowcase" class="wholesale-hero-showcase">
+      <!-- Sabit Sarı Güneş Küresi & Dönen İnce Işın Çizgileri -->
+      <div class="wholesale-sun-stage" aria-hidden="true">
+        <div class="wholesale-sun-rays" id="wholesaleSunRays"></div>
+        <div class="wholesale-sun-core"></div>
+      </div>
+
+      <div class="container position-relative z-2 py-5">
+        <!-- Kabartmalı, İçi Dolu Beyaz Ortalanmış Başlık -->
+        <h1 class="wholesale-embossed-title text-center mx-auto">
+          Sıradan raflara değil, lezzet tutkunlarına. En iyi etler, en özel sosu hak eder, raflarımızı birlikte büyütelim.
+        </h1>
+
+        <!-- Dikey Boşluk & 3'lü Kare Elips Köşeli Fotoğraflar -->
+        <div class="row g-2 justify-content-center wholesale-photos-row">
+          <div class="col-12 col-md-4">
+            <div class="wholesale-photo-card" data-tilt="-2" data-x="22" data-y="-24">
+              <img src="images/toptan-1.jpg" alt="Köz & Meşe Ahşap Kasa Teşhir" class="wholesale-photo-img">
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="wholesale-photo-card" data-tilt="1.2" data-x="0" data-y="32">
+              <img src="images/toptan-2.jpg" alt="Köz & Meşe Ödüllü Barbekü Sosları" class="wholesale-photo-img">
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="wholesale-photo-card" data-tilt="-1.5" data-x="-22" data-y="96">
+              <img src="images/toptan-3.jpg" alt="Köz & Meşe Üçlü Sos Koleksiyonu" class="wholesale-photo-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-5">
       <div class="text-center mb-5">
         <span class="badge rounded-pill text-bg-dark border border-secondary px-3 py-2 mb-3">B2B &amp; PERAKENDE ORTAKLIĞI</span>
         <h1 class="display-4 fw-bold text-uppercase" style="font-family: 'Oswald', sans-serif; color: #f5e6cf;">
@@ -134,5 +169,47 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cards = document.querySelectorAll(".wholesale-photo-card");
+      cards.forEach((card) => {
+        const tilt = card.getAttribute("data-tilt") || "0";
+        const y = card.getAttribute("data-y") || "0";
+        card.style.setProperty("--w-tilt", `${tilt}deg`);
+        card.style.setProperty("--w-y", `${y}px`);
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            entry.target.classList.toggle("is-straight", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.35 }
+      );
+      cards.forEach((card) => observer.observe(card));
+
+      const rays = document.getElementById("wholesaleSunRays");
+      function handleWholesaleScroll() {
+        const scrollY = window.scrollY;
+        const progress = Math.min(Math.max(scrollY / 260, 0), 1);
+
+        if (rays) {
+          rays.classList.toggle("is-reversed", scrollY > 40);
+        }
+        cards.forEach((card) => {
+          const startX = parseFloat(card.getAttribute("data-x") || "0");
+          const startY = parseFloat(card.getAttribute("data-y") || "0");
+          const startTilt = parseFloat(card.getAttribute("data-tilt") || "0");
+          const currentX = startX * (1 - progress);
+          const currentY = startY * (1 - progress);
+          const currentTilt = startTilt * (1 - progress);
+          card.style.transform = `translate(${currentX.toFixed(1)}px, ${currentY.toFixed(1)}px) rotate(${currentTilt.toFixed(2)}deg)`;
+        });
+      }
+      window.addEventListener("scroll", handleWholesaleScroll, { passive: true });
+      handleWholesaleScroll();
+    });
+  </script>
 </body>
 </html>

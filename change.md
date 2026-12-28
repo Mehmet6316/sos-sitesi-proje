@@ -8,7 +8,7 @@ Bu dosya, **KÖZ & MEŞE Barbekü Sos** web sitesi projesinde yapılan tüm geli
 
 ### Eklenenler
 - **Toptan Satış Sayfası & Menü Bağlantısı:** Üst menüye dikey kaydırma animasyonlu `TOPTAN SATIŞ` seçeneği eklendi ve yeni oluşturulan `toptan-satis.html` sayfasına bağlandı.
-- **Toptan Satış Sayfası (`toptan-satis.html`):** İşletmeler için esnek koli seçenekleri, bayi iskontosu, hızlı sevkiyat bilgileri ve toptan fiyat teklifi formu oluşturuldu.
+- **Toptan Satış Sayfası (`toptan-satis.html`):** Üst bölüme özel kapsayıcı (`#wholesaleHeroShowcase`) içinde sabit sarı güneş küresi ve kaydırma yönüne göre dönüş yönü tersine dönen ince ışın çizgileri eklendi; kabartmalı beyaz başlık ve kaydırıldıkça eğik asimetrik açıdan düz paralel hizaya geçen 3 kare elips köşeli gerçek ürün fotoğrafı (`images/toptan-1.jpg`, `images/toptan-2.jpg`, `images/toptan-3.jpg`) yerleştirildi. Ayrıca işletmeler için esnek koli seçenekleri, bayi iskontosu, hızlı sevkiyat bilgileri ve toptan fiyat teklifi formu oluşturuldu.
 
 ---
 
