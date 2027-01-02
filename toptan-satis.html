@@ -13,17 +13,33 @@
 </head>
 <body class="bg-black text-light">
 
-  <!-- Üst Menü -->
-  <header class="sticky-top bg-black border-bottom border-dark-subtle">
+  <!-- Üst Menü (Ana Sayfa ile Birebir Aynı) -->
+  <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg navbar-dark py-3">
-      <div class="container-fluid px-3 px-md-5">
-        <a class="navbar-brand fw-bold text-uppercase" href="index.html" style="font-family: 'Oswald', sans-serif; letter-spacing: 0.06em;">
-          KÖZ &amp; MEŞE
+      <div class="container-fluid px-3 px-lg-5">
+        <a class="navbar-brand brand-logo d-flex flex-column align-items-center" href="index.html" aria-label="Köz & Meşe Ana Sayfa">
+          <div class="brand-text-wrap text-center">
+            <span class="brand-title">KÖZ &amp; MEŞE</span>
+            <span class="brand-sub">ARTISAN BBQ</span>
+          </div>
+          <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" stroke="#E85D04" stroke-width="2.5" />
+            <path d="M32 14C26 24 21 31 21 39C21 45.0751 25.9249 50 32 50C38.0751 50 43 45.0751 43 39C43 31 38 24 32 14Z" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M32 25C29.5 29 28 32.5 28 36C28 39.3137 29.7909 42 32 42C34.2091 42 36 39.3137 36 36C36 32.5 34.5 29 32 25Z" fill="#E85D04" />
+          </svg>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#toptanNav" aria-controls="toptanNav" aria-expanded="false" aria-label="Menüyü Aç">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="toptanNav">
+
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="index.html#choose-weapon" class="btn btn-outline-light position-relative cart-trigger-btn" aria-label="Sepet">
+            <i class="bi bi-bag-fill"></i>
+            <span class="cart-badge badge rounded-pill bg-ember">0</span>
+          </a>
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#toptanNav" aria-controls="toptanNav" aria-expanded="false" aria-label="Menüyü Aç">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-end" id="toptanNav">
           <ul class="navbar-nav align-items-lg-center gap-lg-4 ms-auto mt-3 mt-lg-0">
             <li class="nav-item">
               <a class="nav-link roll-link" href="index.html#choose-weapon" data-text="SATIN ALMA">
@@ -38,9 +54,31 @@
               </a>
             </li>
             <li class="nav-item">
+              <a class="nav-link roll-link" href="index.html#footer" data-text="MAĞAZALARIMIZ">
+                <span class="roll-text-filled">MAĞAZALARIMIZ</span>
+                <span class="roll-text-outline" aria-hidden="true">MAĞAZALARIMIZ</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link roll-link" href="index.html#footer" data-text="İLETİŞİM">
+                <span class="roll-text-filled">İLETİŞİM</span>
+                <span class="roll-text-outline" aria-hidden="true">İLETİŞİM</span>
+              </a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link roll-link active" href="toptan-satis.html" data-text="TOPTAN SATIŞ">
                 <span class="roll-text-filled">TOPTAN SATIŞ</span>
                 <span class="roll-text-outline" aria-hidden="true">TOPTAN SATIŞ</span>
+              </a>
+            </li>
+            <li class="nav-item d-none d-lg-block ms-lg-2">
+              <a href="index.html#choose-weapon" class="btn btn-cart d-flex align-items-center gap-2">
+                <i class="bi bi-bag-fill"></i>
+                <span class="roll-link cart-roll-link">
+                  <span class="roll-text-filled">SEPET</span>
+                  <span class="roll-text-outline" aria-hidden="true">SEPET</span>
+                </span>
+                <span class="cart-badge badge rounded-pill bg-ember">0</span>
               </a>
             </li>
           </ul>
@@ -86,104 +124,391 @@
       </div>
     </div>
 
-    <div class="container py-5">
-      <div class="text-center mb-5">
-        <span class="badge rounded-pill text-bg-dark border border-secondary px-3 py-2 mb-3">B2B &amp; PERAKENDE ORTAKLIĞI</span>
-        <h1 class="display-4 fw-bold text-uppercase" style="font-family: 'Oswald', sans-serif; color: #f5e6cf;">
-          TOPTAN SATIŞ &amp; BAYİLİK
-        </h1>
-        <p class="lead text-secondary mx-auto" style="max-width: 680px;">
-          Restoranlar, kasaplar, gurme marketler ve barbekü noktaları için özel koli fiyatları ve düzenli tedarik avantajları.
-        </p>
-      </div>
-
-      <div class="row g-4 mb-5">
-        <div class="col-12 col-md-4">
-          <div class="p-4 rounded-4 h-100" style="background-color: #14110f; border: 1px dashed rgba(245, 230, 207, 0.35);">
-            <i class="bi bi-box-seam fs-2 mb-3 d-block" style="color: #d94e1f;"></i>
-            <h3 class="h5 fw-bold text-uppercase" style="font-family: 'Oswald', sans-serif;">Esnek Koli Seçenekleri</h3>
-            <p class="text-secondary mb-0">12'li, 24'lü ve palet bazlı karma veya tek aroma koli siparişleri.</p>
-          </div>
-        </div>
-        <div class="col-12 col-md-4">
-          <div class="p-4 rounded-4 h-100" style="background-color: #14110f; border: 1px dashed rgba(245, 230, 207, 0.35);">
-            <i class="bi bi-percent fs-2 mb-3 d-block" style="color: #d94e1f;"></i>
-            <h3 class="h5 fw-bold text-uppercase" style="font-family: 'Oswald', sans-serif;">Özel Bayi İskontosu</h3>
-            <p class="text-secondary mb-0">Yüksek hacimli alımlarda %35'e varan toptan satış indirimi.</p>
-          </div>
-        </div>
-        <div class="col-12 col-md-4">
-          <div class="p-4 rounded-4 h-100" style="background-color: #14110f; border: 1px dashed rgba(245, 230, 207, 0.35);">
-            <i class="bi bi-truck fs-2 mb-3 d-block" style="color: #d94e1f;"></i>
-            <h3 class="h5 fw-bold text-uppercase" style="font-family: 'Oswald', sans-serif;">Hızlı &amp; Güvenli Sevkiyat</h3>
-            <p class="text-secondary mb-0">Türkiye geneli kırılmaya karşı korumalı ambalajla hızlı teslimat.</p>
-          </div>
+    <!-- Ayrı Bölüm: Fotoğrafların Altında Tek Seferlik Giriş Animasyonlu Vurgu Metni -->
+    <div class="wholesale-highlight-section py-5">
+      <div class="container">
+        <div class="wholesale-highlight-wrap text-center mx-auto" id="wholesaleHighlight">
+          <h2 class="wholesale-highlight-text mb-0">
+            Köz Meşe sıradan bir sos değildir; şef imzalı lezzetler, gerçek malzemeler ve insanların vazgeçemeyeceği bir lezzet. Raflar, tavuk kanatları, burgerler, pizzalar ve pişirdiğiniz diğer her şey için tasarlandı.
+          </h2>
         </div>
       </div>
+    </div>
 
-      <!-- Toptan Başvuru Formu -->
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-8">
-          <div class="p-4 p-md-5 rounded-4" style="background-color: #14110f; border: 1.5px dashed rgba(245, 230, 207, 0.45);">
-            <h2 class="h3 fw-bold text-uppercase mb-4 text-center" style="font-family: 'Oswald', sans-serif; color: #f5e6cf;">
-              TOPTAN FİYAT TEKLİFİ ALIN
-            </h2>
-            <form onsubmit="event.preventDefault(); alert('Toptan satış talebiniz alındı! Ekibimiz en kısa sürede sizinle iletişime geçecektir.'); this.reset();">
-              <div class="row g-3">
-                <div class="col-12 col-md-6">
-                  <label class="form-label text-secondary small">İşletme / Firma Adı</label>
-                  <input type="text" class="form-control bg-black text-light border-secondary" required>
-                </div>
-                <div class="col-12 col-md-6">
-                  <label class="form-label text-secondary small">Yetkili Adı Soyadı</label>
-                  <input type="text" class="form-control bg-black text-light border-secondary" required>
-                </div>
-                <div class="col-12 col-md-6">
-                  <label class="form-label text-secondary small">E-posta Adresi</label>
-                  <input type="email" class="form-control bg-black text-light border-secondary" required>
-                </div>
-                <div class="col-12 col-md-6">
-                  <label class="form-label text-secondary small">Telefon Numarası</label>
-                  <input type="tel" class="form-control bg-black text-light border-secondary" required>
-                </div>
-                <div class="col-12">
-                  <label class="form-label text-secondary small">Talep Edilen Adet / Notunuz</label>
-                  <textarea class="form-control bg-black text-light border-secondary" rows="3" placeholder="Örn: 5 koli karma sos siparişi..."></textarea>
-                </div>
-                <div class="col-12 text-center mt-4">
-                  <button type="submit" class="btn btn-ember btn-lg px-5 fw-bold">TEKLİF TALEBİ GÖNDER</button>
-                </div>
-              </div>
-            </form>
+    <!-- Ayrı Bölüm: 3 Satırlı Neden / Ne / Kim Kartları -->
+    <div id="wholesaleThreeCards" class="wholesale-three-cards-section py-5">
+      <div class="container-fluid px-3 px-md-5">
+        <!-- 1. Satır: NEDEN? (Sol Siyah) & CARRY BUCKS SOSU NEDEN (Sağ Hardal Sarısı) -->
+        <div class="row g-4 align-items-stretch wholesale-card-row mb-5">
+          <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center">
+            <div class="wholesale-q-word wholesale-q-tilt-left">NEDEN?</div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="wholesale-color-card wholesale-card-mustard h-100">
+              <h3 class="wholesale-card-heading">
+                <span class="d-block">CARRY</span>
+                <span class="d-block">BUCKS SOSU NEDEN</span>
+              </h3>
+              <ul class="wholesale-card-list">
+                <li><span class="check-mark">✓</span><span><strong>İnsanların hatırladığı</strong>, kimin ilk keşfettiği konusunda tartışmalara yol açan türden bir lezzet.</span></li>
+                <li><span class="check-mark">✓</span><span>Müşterilerinizin Google'da arama yapmasına gerek kalmayan <strong>gerçek malzemeler</strong>.</span></li>
+                <li><span class="check-mark">✓</span><span><strong>İddialı bir şişe</strong> — Cam. Cesur. Rafta dikkat çekici bir varlık.</span></li>
+                <li><span class="check-mark">✓</span><span><strong>İşte bir hikaye</strong> — Şef tarafından hazırlanmış. Küçük partiler halinde. Fabrika ürünü değil.</span></li>
+                <li><span class="check-mark">✓</span><span><strong>Tekrar eden müşteriler</strong> — gizli süper gücümüz.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Satır: ORTAKLARIMIZIN ELDE ETTİKLERİ (Sol Koyu Turuncu) & NE? (Sağ Siyah) -->
+        <div class="row g-4 align-items-stretch wholesale-card-row mb-5">
+          <div class="col-12 col-lg-6 order-2 order-lg-1">
+            <div class="wholesale-color-card wholesale-card-orange h-100">
+              <h3 class="wholesale-card-heading">ORTAKLARIMIZIN ELDE ETTİKLERİ</h3>
+              <ul class="wholesale-card-list">
+                <li><span class="check-mark">✓</span><span><strong>Toptan fiyatlandırma</strong> — her şişede kazanma şansı</span></li>
+                <li><span class="check-mark">✓</span><span><strong>Kolay sipariş verme</strong> — sizi zorlu işlemlerden geçirmiyoruz.</span></li>
+                <li><span class="check-mark">✓</span><span><strong>Hızlı teslimat</strong> — insanlar ilk şişelerini bitirmeden önce bile biz gönderiyoruz.</span></li>
+                <li><span class="check-mark">✓</span><span><strong>Menü farklılaştırması</strong> — sizi caddenin karşısındaki mekandan ayıran bir sos</span></li>
+                <li><span class="check-mark">✓</span><span><strong>Mükemmel lezzet</strong> — Sırlar. Karamelize olur. Yapışkan. Kanatlar, kaburgalar ve barbekü tavuklu pizza için idealdir.</span></li>
+                <li><span class="check-mark">✓</span><span><strong>Ücretsiz müşteri eğitimi:</strong> "Evet, gerçekten de o kadar iyi."</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 order-1 order-lg-2 d-flex align-items-center justify-content-center">
+            <div class="wholesale-q-word wholesale-q-tilt-right">NE?</div>
+          </div>
+        </div>
+
+        <!-- 3. Satır: KİM? (Sol Siyah) & KÖZ & MEŞE KİMİN İÇİN ÇALIŞIYOR? (Sağ Kiraz Kırmızısı) -->
+        <div class="row g-4 align-items-stretch wholesale-card-row position-relative" id="wholesaleRowThree">
+          <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center">
+            <div class="wholesale-q-word wholesale-q-tilt-left">KİM?</div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="wholesale-color-card wholesale-card-cherry h-100">
+              <h3 class="wholesale-card-heading">KÖZ &amp; MEŞE KİMİN İÇİN ÇALIŞIYOR?</h3>
+              <ul class="wholesale-card-list">
+                <li><span class="check-mark">✓</span><span>Özel gıda mağazaları</span></li>
+                <li><span class="check-mark">✓</span><span>Çiftlik pazarları ve kooperatifler</span></li>
+                <li><span class="check-mark">✓</span><span>Bira fabrikaları ve tadım salonları</span></li>
+                <li><span class="check-mark">✓</span><span>Kasap dükkanları ve et tezgahları</span></li>
+                <li><span class="check-mark">✓</span><span>Barbekü mekanları ve pizzacılar</span></li>
+                <li><span class="check-mark">✓</span><span>Ortalama müşteriye hizmet vermeyi reddeden restoranlar</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3. Bölüm Üzerinde Paralaks ile Beliren REVBENE & WEBS (Ana sayfadaki gibi) -->
+          <div class="wholesale-revbene-overlay" id="wholesaleRevbene" aria-hidden="true">
+            <div class="w-revbene-word">REVBENE</div>
+            <div class="w-webs-word">WEBS</div>
           </div>
         </div>
       </div>
     </div>
+
+    <!-- Ayrı Bölüm: Ana Sayfadaki Video Izgarası & Sürekli Akan Video Şeridi -->
+    <div class="wholesale-video-section-wrap" style="position: relative; z-index: 6; margin-top: 4rem;">
+      <section id="sos-reklami" class="sos-reklami-section py-3" style="background: transparent;">
+      <div class="video-marquee-viewport">
+        <div class="video-marquee-track">
+          <!-- Grup 1 -->
+          <div class="video-marquee-group">
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 1 Ates.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 2 Sise.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 3 Mangal.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 4 Sofra.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+          </div>
+          <!-- Grup 2 (Kesintisiz döngü için) -->
+          <div class="video-marquee-group" aria-hidden="true">
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 1 Ates.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 2 Sise.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 3 Mangal.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+            <div class="video-card-wrap">
+              <div class="sos-reklami-pill">
+                <span class="pill-dot"></span>
+                <span class="sos-reklami-title">SOS REKLAMI</span>
+                <span class="pill-dot"></span>
+              </div>
+              <div class="video-card">
+                <video src="videos/Koz Mese 4 Sofra.mp4" autoplay muted loop playsinline></video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- Ayrı Bölüm: Kiraz & Sarımsaklı Yarım Arka Plan + SIGN UP TODBRY + Toptan Başvuru Formu -->
+    <div id="wholesaleSignupSection" class="wholesale-signup-section">
+      <!-- Üst Yarım Arka Plan: Gerçekçi Kiraz & Sarımsak Görseli + Elips Yaylı SIGN UP TODBRY -->
+      <div class="wholesale-signup-banner">
+        <!-- İki Yandan Elips Şeklinde SIGN UP TODBRY -->
+        <div class="signup-arc-wrap once-reveal text-center">
+          <svg viewBox="0 0 1000 180" class="signup-arc-svg" role="img" aria-label="SIGN UP TODBRY">
+            <defs>
+              <path id="signupArcPath" d="M 40 165 Q 500 20 960 165" />
+            </defs>
+            <text class="signup-arc-text">
+              <textPath href="#signupArcPath" startOffset="50%" text-anchor="middle">
+                SİGN UP TOD<tspan dx="-34">B</tspan>İR<tspan dx="-32">Y</tspan>
+              </textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Ortadaki Beyaz Çerçeveli Dikey Form Kutusu -->
+      <div class="container position-relative z-3">
+        <div class="wholesale-form-card mx-auto">
+          <p class="wholesale-form-intro text-center mb-4">
+            Aşağıdaki formu doldurun, biz de size toptan satış erişimini Doug'un kötü sosu tespit etmesinden daha hızlı bir şekilde sağlayalım.
+          </p>
+          <form onsubmit="event.preventDefault(); alert('Toptan satış başvurunuz alındı! En kısa sürede sizinle iletişime geçeceğiz.'); this.reset();">
+            <div class="mb-3">
+              <input type="text" class="form-control wholesale-input" placeholder="Ad" aria-label="Ad" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control wholesale-input" placeholder="E-posta" aria-label="E-posta" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control wholesale-input" placeholder="İşletme Adı" aria-label="İşletme Adı" required>
+            </div>
+            <div class="mb-3">
+              <select class="form-select wholesale-input" aria-label="Bizi nasıl duydunuz?" required>
+                <option value="" selected disabled>Bizi nasıl duydunuz?</option>
+                <option value="instagram">Instagram</option>
+                <option value="facebook">Facebook</option>
+                <option value="google">Google</option>
+                <option value="arkadaslar">Kaliteli arkadaşlar</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <textarea class="form-control wholesale-input" rows="4" placeholder="Mesaj" aria-label="Mesaj"></textarea>
+            </div>
+            <button type="submit" class="wholesale-submit-btn w-100">
+              <span class="w-btn-front">GÖNDER</span>
+              <span class="w-btn-back" aria-hidden="true">GÖNDER</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
   </main>
 
-  <footer class="py-4 mt-5" style="border-top: 1px dashed rgba(245, 230, 207, 0.3);">
-    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small">
-      <span>&copy; 2026 . KÖZ &amp; MEŞE. Tüm hakları saklıdır.</span>
-      <span>Web sitesi tarafından Dikkat Çekici</span>
+  <footer id="footer" class="site-footer once-reveal py-5">
+    <div class="container-fluid px-3 px-md-5">
+      <div class="row g-4 align-items-stretch">
+        <!-- 1. Sol: Elips Köşeli Logo Karesi -->
+        <div class="col-12 col-md-6 col-lg-2 d-flex">
+          <div class="footer-logo-box w-100">
+            <svg viewBox="0 0 120 120" width="92" height="92" aria-label="KÖZ & MEŞE Logo">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#f5e6cf" stroke-width="2" stroke-dasharray="5 4"/>
+              <path d="M60 22 C46 42 42 62 60 88 C78 62 74 42 60 22 Z" fill="#d94e1f"/>
+              <text x="60" y="64" text-anchor="middle" font-family="Oswald, sans-serif" font-size="17" font-weight="800" fill="#f5e6cf">KÖZ &amp; MEŞE</text>
+              <text x="60" y="80" text-anchor="middle" font-family="Oswald, sans-serif" font-size="9" font-weight="700" fill="#f5e6cf" letter-spacing="2">ARTISAN BBQ</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 2. Orta-Sol: Kesikli Çizgili Dikey Menü -->
+        <div class="col-12 col-md-6 col-lg-3 d-flex">
+          <nav class="footer-nav-list w-100" aria-label="Alt Menü">
+            <a href="index.html#choose-weapon" class="footer-nav-item">
+              <span>MAĞAZA</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="index.html#build-pack" class="footer-nav-item">
+              <span>PERAKENDECİ OLUN</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="index.html#story-guide" class="footer-nav-item">
+              <span>HAKKINDA</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="index.html#temiz-icerik" class="footer-nav-item">
+              <span>SSS</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#footer" class="footer-nav-item">
+              <span>İLETİŞİM</span>
+              <span class="footer-nav-arrow" aria-hidden="true">→</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- 3. Orta-Sağ: Köz & Meşe Kulübüne Katılın & E-posta -->
+        <div class="col-12 col-lg-5 d-flex flex-column justify-content-between">
+          <div>
+            <h3 class="footer-club-title">KÖZ &amp; MEŞE KULÜBÜNE KATILIN</h3>
+            <p class="footer-club-desc">
+              Yeni lezzetler. Stok yenilemeleri. Muhteşem tarifler. Yeni ürünler.
+            </p>
+          </div>
+
+          <form class="footer-email-form" onsubmit="event.preventDefault();">
+            <input type="email" class="footer-email-input" placeholder="E-postanız..." aria-label="E-posta adresiniz" required>
+            <button type="submit" class="footer-email-btn" aria-label="Gönder">
+              <span class="email-arrow-icon" aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- 4. Sağ: Instagram & Facebook -->
+        <div class="col-12 col-lg-2 d-flex flex-row flex-lg-column gap-3">
+          <a href="#" class="footer-social-btn flex-grow-1" aria-label="Instagram">
+            <span class="social-icon-wrap"><i class="bi bi-instagram"></i></span>
+          </a>
+          <a href="#" class="footer-social-btn flex-grow-1" aria-label="Facebook">
+            <span class="social-icon-wrap"><i class="bi bi-facebook"></i></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small mt-4 pt-3" style="border-top: 1px dashed rgba(245, 230, 207, 0.3);">
+        <span>&copy; 2027 . KÖZ &amp; MEŞE. Tüm hakları saklıdır.</span>
+        <span>Web sitesi tarafından Dikkat Çekici</span>
+      </div>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
+      // Menü altındaki başlık için daktilo giriş animasyonu, bitince fotoğraflar yüklenir
+      const heroTitleEl = document.querySelector(".wholesale-embossed-title");
+      const photosRowEl = document.querySelector(".wholesale-photos-row");
+      if (heroTitleEl) {
+        const fullText = heroTitleEl.textContent.trim();
+        heroTitleEl.textContent = "";
+        let charIdx = 0;
+        const typeTimer = setInterval(() => {
+          heroTitleEl.textContent += fullText.charAt(charIdx);
+          charIdx++;
+          if (charIdx >= fullText.length) {
+            clearInterval(typeTimer);
+            if (photosRowEl) photosRowEl.classList.add("photos-ready");
+          }
+        }, 28);
+      } else if (photosRowEl) {
+        photosRowEl.classList.add("photos-ready");
+      }
+
       const cards = document.querySelectorAll(".wholesale-photo-card");
       cards.forEach((card) => {
         const tilt = card.getAttribute("data-tilt") || "0";
         const y = card.getAttribute("data-y") || "0";
         card.style.setProperty("--w-tilt", `${tilt}deg`);
         card.style.setProperty("--w-y", `${y}px`);
-      });
+        // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
 
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
             entry.target.classList.toggle("is-straight", entry.isIntersecting);
-          });
+            // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
         },
         { threshold: 0.35 }
       );
@@ -205,10 +530,180 @@
           const currentY = startY * (1 - progress);
           const currentTilt = startTilt * (1 - progress);
           card.style.transform = `translate(${currentX.toFixed(1)}px, ${currentY.toFixed(1)}px) rotate(${currentTilt.toFixed(2)}deg)`;
+          // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
         });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
       }
       window.addEventListener("scroll", handleWholesaleScroll, { passive: true });
       handleWholesaleScroll();
+
+      // Vurgu metni için bloklar/satırlar halinde kademeli giriş animasyonu (tek seferlik)
+      const highlightEl = document.getElementById("wholesaleHighlight");
+      const highlightTextEl = highlightEl ? highlightEl.querySelector(".wholesale-highlight-text") : null;
+      if (highlightEl && highlightTextEl) {
+        const words = highlightTextEl.textContent.trim().split(/\s+/);
+        const chunks = [];
+        for (let i = 0; i < words.length; i += 3) {
+          chunks.push(words.slice(i, i + 3).join(" "));
+        }
+        highlightTextEl.innerHTML = chunks
+          .map((chunk, i) => `<span class="reveal-word" style="transition-delay: ${i * 110}ms">${chunk}</span>`)
+          .join(" ");
+
+        const highlightObserver = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-revealed");
+                obs.unobserve(entry.target);
+              }
+              // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
+          },
+          { threshold: 0.2 }
+        );
+        highlightObserver.observe(highlightEl);
+      }
+
+      // 3 Satırlı Kartlar için sırayla kayma + içindeki metinlere gecikmeli yüklenme animasyonu
+      const cardRows = document.querySelectorAll(".wholesale-card-row");
+      cardRows.forEach((row) => {
+        const items = row.querySelectorAll(".wholesale-card-heading, .wholesale-card-list li");
+        items.forEach((item, idx) => {
+          item.style.transitionDelay = `${150 + idx * 90}ms`;
+          // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
+        // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
+
+      const rowObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-in-view");
+            }
+            // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
+    });
+        },
+        { threshold: 0.18 }
+      );
+      cardRows.forEach((row) => rowObserver.observe(row));
+
+      // 3. Bölüm üzerinde REVBENE WEBS paralaks efekti & senkronize akış
+      const rowThree = document.getElementById("wholesaleRowThree");
+      const wRevbene = document.getElementById("wholesaleRevbene");
+      if (rowThree && wRevbene) {
+        window.addEventListener("scroll", () => {
+          const rect = rowThree.getBoundingClientRect();
+          const vh = window.innerHeight;
+          const progress = Math.min(Math.max((vh - rect.top) / (vh + rect.height), 0), 1);
+          const yShift = (0.5 - progress) * 140;
+          wRevbene.style.transform = `translate(-50%, calc(-50% + ${yShift.toFixed(1)}px)) rotate(-1.5deg)`;
+          wRevbene.classList.toggle("is-visible", rect.top < vh * 0.78 && rect.bottom > vh * 0.12);
+        }, { passive: true });
+      }
+      // Kaydırma hızına bağlı tek seferlik yumuşak görünürlük (SİGN UP TODBİRY & Footer)
+      const onceEls = document.querySelectorAll(".once-reveal");
+      function updateScrollReveal() {
+        const vh = window.innerHeight;
+        onceEls.forEach((el) => {
+          const prevMax = parseFloat(el.dataset.maxProgress || "0");
+          if (prevMax >= 1) return;
+          const rect = el.getBoundingClientRect();
+          const current = Math.min(Math.max((vh - rect.top) / (vh * 0.45), 0), 1);
+          const progress = Math.max(prevMax, current);
+          el.dataset.maxProgress = progress.toFixed(3);
+          el.style.opacity = progress.toFixed(3);
+          el.style.transform = `translateY(${((1 - progress) * 55).toFixed(1)}px)`;
+          if (progress > 0.05) el.classList.add("is-revealed");
+        });
+      }
+      window.addEventListener("scroll", updateScrollReveal, { passive: true });
+      updateScrollReveal();
     });
   </script>
 </body>

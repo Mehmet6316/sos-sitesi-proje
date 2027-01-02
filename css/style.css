@@ -2013,8 +2013,8 @@ body {
   left: 50%;
   top: 62%;
   transform: translate(-50%, -50%);
-  width: clamp(340px, 46vw, 560px);
-  height: clamp(340px, 46vw, 560px);
+  width: clamp(420px, 58vw, 720px);
+  height: clamp(420px, 58vw, 720px);
   pointer-events: none;
   z-index: 0;
 }
@@ -2035,11 +2035,17 @@ body {
   border-radius: 50%;
   background: repeating-conic-gradient(
     from 0deg,
-    rgba(255, 224, 130, 0.7) 0deg 1.2deg,
-    transparent 1.2deg 15deg
+    rgba(245, 230, 207, 0.35) 0deg 1deg,
+    transparent 1deg 15deg
   );
-  -webkit-mask-image: radial-gradient(circle, transparent 34%, #000 38%, #000 74%, transparent 100%);
-  mask-image: radial-gradient(circle, transparent 34%, #000 38%, #000 74%, transparent 100%);
+  -webkit-mask-image:
+    radial-gradient(circle, transparent 34%, #000 38%, #000 88%, transparent 100%),
+    repeating-radial-gradient(circle, #000 0 28px, transparent 28px 42px);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle, transparent 34%, #000 38%, #000 88%, transparent 100%),
+    repeating-radial-gradient(circle, #000 0 28px, transparent 28px 42px);
+  mask-composite: intersect;
   animation: sunRaysSpin 28s linear infinite;
 }
 
@@ -2087,4 +2093,414 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+
+/* Toptan Satış Fotoğraflar Altı Vurgu Metni (Ayrı Bölüm & Tek Seferlik Giriş Animasyonu) */
+.wholesale-highlight-section {
+  background-color: #080706;
+}
+
+.wholesale-highlight-wrap {
+  margin-top: 1.5rem;
+  max-width: 980px;
+  opacity: 0;
+  transform: translateY(42px);
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wholesale-highlight-wrap.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wholesale-highlight-text {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(1.5rem, 2.8vw, 2.35rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  text-shadow:
+    0 2px 0 #a3a3a3,
+    0 5px 16px rgba(0, 0, 0, 0.85);
+}
+
+.wholesale-highlight-wrap .reveal-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(28px) rotate(3deg);
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wholesale-highlight-wrap.is-revealed .reveal-word {
+  opacity: 1;
+  transform: translateY(0) rotate(0deg);
+}
+
+
+/* =====================================================
+   TOPTAN SATIŞ: 3 SATIRLI NEDEN / NE / KİM KARTLARI
+   ===================================================== */
+.wholesale-three-cards-section {
+  background-color: #080706;
+  overflow-x: clip;
+  border-top: 1px dashed rgba(245, 230, 207, 0.35);
+  margin-top: 4.5rem;
+  padding-top: 3.5rem;
+}
+
+.wholesale-card-row {
+  position: sticky;
+  top: 84px;
+  background-color: #080706;
+  padding: 1rem 0;
+  opacity: 0;
+  transform: translateY(45px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wholesale-card-row.is-in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wholesale-q-word {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(4.5rem, 11vw, 9rem);
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  user-select: none;
+  text-shadow:
+    0 3px 0 #a3a3a3,
+    0 8px 22px rgba(0, 0, 0, 0.85);
+}
+
+.wholesale-q-tilt-left {
+  transform: rotate(-4deg);
+}
+
+.wholesale-q-tilt-right {
+  transform: rotate(3.5deg);
+}
+
+.wholesale-color-card {
+  border-radius: 18px;
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  color: #ffffff;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.7);
+}
+
+.wholesale-card-mustard {
+  background-color: #b88635;
+}
+
+.wholesale-card-orange {
+  background-color: #e64a19;
+}
+
+.wholesale-card-cherry {
+  background-color: #c62828;
+}
+
+.wholesale-card-heading {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(1.85rem, 3.4vw, 2.85rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.05;
+  margin-bottom: 1.75rem;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wholesale-card-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wholesale-card-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.35);
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wholesale-card-row.is-in-view .wholesale-card-heading,
+.wholesale-card-row.is-in-view .wholesale-card-list li {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wholesale-card-list li:last-child {
+  border-bottom: none;
+}
+
+.wholesale-card-list .check-mark {
+  font-weight: 800;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.wholesale-revbene-overlay {
+  position: absolute;
+  left: 50%;
+  top: 62%;
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 4;
+  transition: opacity 0.5s ease;
+}
+
+.w-revbene-word {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(5.5rem, 21vw, 19rem);
+  font-weight: 900;
+  color: #080706;
+  -webkit-text-stroke: 2px #f5e6cf;
+  letter-spacing: 0.02em;
+  line-height: 0.88;
+}
+
+.w-webs-word {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: clamp(5rem, 19vw, 17.5rem);
+  font-weight: 900;
+  color: #080706;
+  -webkit-text-stroke: 2px #f5e6cf;
+  letter-spacing: 0.04em;
+  line-height: 0.88;
+  text-align: left;
+  padding-left: 2vw;
+  margin-top: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.wholesale-revbene-overlay.is-visible {
+  opacity: 0.95;
+}
+
+
+/* =====================================================
+   TOPTAN SATIŞ: SIGN UP TODBRY & BAŞVURU FORMU
+   ===================================================== */
+.wholesale-signup-section {
+  position: relative;
+  background-color: #080706;
+  padding-bottom: 5rem;
+}
+
+.wholesale-signup-banner {
+  position: relative;
+  height: 520px;
+  background:
+    linear-gradient(to bottom, rgba(8, 7, 6, 0.12) 0%, rgba(8, 7, 6, 0.45) 100%),
+    url('../images/signup-bg.jpg') center center / cover no-repeat;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 2.5rem;
+}
+
+.signup-produce-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.signup-bg-item {
+  position: absolute;
+  filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.85));
+}
+
+.signup-cherry-1 { top: 28%; left: 2%; width: clamp(75px, 10vw, 125px); }
+.signup-cherry-2 { top: 8%; left: 24%; width: clamp(85px, 11vw, 140px); opacity: 0.85; }
+.signup-garlic-1 { bottom: 6%; left: 16%; width: clamp(65px, 8vw, 105px); }
+.signup-garlic-2 { bottom: 4%; right: 14%; width: clamp(85px, 11vw, 140px); }
+
+.signup-arc-wrap {
+  position: relative;
+  z-index: 2;
+  width: min(98vw, 1340px);
+}
+
+.signup-arc-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.signup-arc-text {
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: 126px;
+  font-weight: 900;
+  fill: #f5e6cf;
+  letter-spacing: 0.03em;
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.85));
+  opacity: 0;
+  transform: translateY(55px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.signup-arc-wrap.is-revealed .signup-arc-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wholesale-form-card {
+  max-width: 430px;
+  margin-top: -235px;
+  background-color: #0b0908;
+  border: 1.5px solid rgba(245, 230, 207, 0.78);
+  border-radius: 16px;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.9);
+}
+
+.wholesale-form-intro {
+  color: #f5e6cf;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.wholesale-input {
+  background-color: #0e0b09 !important;
+  border: 1px dashed rgba(245, 230, 207, 0.35) !important;
+  border-radius: 8px !important;
+  color: #ffffff !important;
+  padding: 0.78rem 1rem;
+  font-size: 0.94rem;
+}
+
+.wholesale-input::placeholder {
+  color: #a1a1aa;
+}
+
+.wholesale-input:focus {
+  border-color: #f5e6cf !important;
+  box-shadow: 0 0 0 0.15rem rgba(245, 230, 207, 0.2) !important;
+}
+
+.wholesale-submit-btn {
+  position: relative;
+  overflow: hidden;
+  height: 48px;
+  border: 1.5px solid #ffffff;
+  border-radius: 10px;
+  background-color: #f5e6cf;
+  color: #080706;
+  font-family: 'Oswald', 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.35s ease;
+}
+
+.wholesale-submit-btn .w-btn-front,
+.wholesale-submit-btn .w-btn-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wholesale-submit-btn .w-btn-back {
+  position: absolute;
+  inset: 0;
+  transform: translateY(100%);
+  color: #ffffff;
+}
+
+.wholesale-submit-btn:hover {
+  background-color: #080706;
+}
+
+.wholesale-submit-btn:hover .w-btn-front {
+  transform: translateY(-100%);
+}
+
+.wholesale-submit-btn:hover .w-btn-back {
+  transform: translateY(0);
+}
+
+/* Tek Seferlik Yüklenme Animasyonu (SİGN UP TODBİRY & Footer) */
+.once-reveal {
+  opacity: 0;
+  transform: translateY(70px);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.once-reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Menü Altındaki 3 Fotoğraf İçin Parça Parça Giriş Animasyonu (Metin bitince başlar) */
+.wholesale-photos-row > div {
+  opacity: 0;
+}
+
+.wholesale-photos-row.photos-ready > div:nth-child(1) {
+  animation: wholesaleFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0s both;
+}
+.wholesale-photos-row.photos-ready > div:nth-child(2) {
+  animation: wholesaleFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+.wholesale-photos-row.photos-ready > div:nth-child(3) {
+  animation: wholesaleFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both;
+}
+
+@keyframes wholesaleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo orta boyutu & Aktif menü vurgusu */
+.brand-text-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.05;
+}
+
+.brand-emblem {
+  width: 56px !important;
+  height: 56px !important;
+}
+
+.navbar .nav-link.active {
+  color: #d94e1f !important;
+  border-bottom: 2px solid #d94e1f;
+  padding-bottom: 0.25rem;
 }

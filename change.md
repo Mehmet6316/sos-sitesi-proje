@@ -4,6 +4,18 @@ Bu dosya, **KÖZ & MEŞE Barbekü Sos** web sitesi projesinde yapılan tüm geli
 
 ---
 
+## [v1.10.0] - 2027-01-02
+
+### Eklenenler
+- **Toptan Satış Vurgu Metni (`toptan-satis.html`):** 3'lü fotoğraf galerisinin altına dikey boşlukla ortalanmış, kabartmalı, içi dolu beyaz ve başlık tipografisinde vurgu metni eklendi; sayfa aşağı kaydırılıp bölüm sınırına girildiğinde yalnızca bir kez oynayan bloklar halinde kademeli giriş animasyonu tanımlandı.
+- **Toptan Satış 3 Satırlı Bilgi Kartları (`#wholesaleThreeCards`):** Ayrı bir kapsayıcı içinde sırasıyla `NEDEN?` / `CARRY BUCKS SOSU NEDEN` (hardal sarısı), `ORTAKLARIMIZIN ELDE ETTİKLERİ` (koyu turuncu) / `NE?` ve `KİM?` / `KÖZ & MEŞE KİMİN İÇİN ÇALIŞIYOR?` (kiraz kırmızısı) kartları, kesikli çizgili maddeler, gecikmeli metin yüklenme ve kaydırma animasyonlarıyla eklendi.
+- **REVBENE WEBS Paralaks Katmanı:** 3. satır üzerinde kaydırmaya bağlı paralaks hareketiyle beliren koyu dolgulu, krem dış hatlı `REVBENE` ve `WEBS` yazısı eklendi.
+- **Toptan Satış Video Şeridi (`#sos-reklami`):** Ana sayfadaki sürekli akan 4'lü video şeridi, stilleri ve bileşen yapısı bozulmadan ayrı bir `div` içinde `REVBENE WEBS` bölümünün hemen altına entegre edildi.
+- **Toptan Satış Başvuru Formu & `SİGN UP TODBİRY` (`#wholesaleSignupSection`):** `#sos-reklami` bölümünün altına gerçekçi kiraz ve sarımsak görselli yarım arka plan, iki yandan elips yaylı `SİGN UP TODBİRY` başlığı ve beyaz çerçeveli dikey toptan satış başvuru formu (`Ad`, `E-posta`, `İşletme Adı`, `Bizi nasıl duydunuz?`, `Mesaj` ve dikey kaydırma animasyonlu `GÖNDER` butonu) eklendi.
+- **Toptan Satış Footer, Üst Menü & Giriş Animasyonları:** Ana sayfadaki üst menü (orta boy `KÖZ & MEŞE` logosu, aktif sayfa vurgusu ve `SEPET`) ile footer (`2027`) birebir eklendi; üst başlık daktilo animasyonu bittikten sonra 3 fotoğrafın sırayla yüklenmesi, `SİGN UP TODBİRY` ve footer için kaydırmaya bağlı tek seferlik yumuşak giriş animasyonları tanımlandı.
+
+---
+
 ## [v1.9.0] - 2026-12-28
 
 ### Eklenenler
